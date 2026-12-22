@@ -4,7 +4,7 @@ from datetime import date
 from pathlib import Path
 import requests
 
-dossier = Path(__file__).resolve().parent.parent / "raw" / date.today().isoformat()
+dossier = Path(__file__).resolve().parent.parent / "raw" / (sys.argv[1] if len(sys.argv) > 1 else date.today().isoformat())
 dossier.mkdir(parents=True, exist_ok=True)
 cible = dossier / "remotive_jobs.json"
 if cible.exists():

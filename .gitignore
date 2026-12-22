@@ -1,4 +1,5 @@
 .env
-raw/
 __pycache__/
 .venv/
+raw/**/so_*.csv
+raw/**/.env.example

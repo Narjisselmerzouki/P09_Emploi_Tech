@@ -5,7 +5,7 @@ from pathlib import Path
 import requests
 
 racine = Path(__file__).resolve().parent.parent
-dossier = racine / "raw" / date.today().isoformat()
+dossier = racine / "raw" / (sys.argv[1] if len(sys.argv) > 1 else date.today().isoformat())
 dossier.mkdir(parents=True, exist_ok=True)
 cible = dossier / "github_repos.json"
 if cible.exists():
@@ -18,8 +18,8 @@ if not jeton and env.exists():
         if ligne.startswith("GITHUB_TOKEN="):
             jeton = ligne.split("=", 1)[1].strip()
 
-langages = ["python", "sql", "java", "csharp", "javascript", "typescript"]
-sujets = ["react", "angular", "nodejs", "docker", "kubernetes",
+langages = ["python", "java", "csharp", "javascript", "typescript"]
+sujets = ["sql", "react", "angular", "nodejs", "docker", "kubernetes",
           "spark", "azure", "aws", "powerbi"]
 requetes = [(t, f"language:{t}") for t in langages] + [(t, f"topic:{t}") for t in sujets]
 

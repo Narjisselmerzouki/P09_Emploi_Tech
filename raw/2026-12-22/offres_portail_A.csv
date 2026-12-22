@@ -1,0 +1,532 @@
+ref,intitule,entreprise,ville,salaire,competences,date_publication,contrat
+portail_A-0,Ingénieur BI,ONCF,Fès,,"C#, Spark, Python, Azure, Node.js",13-03-25,Stage
+portail_A-1,Data Analyst,Atos,casa,,"Angular, Kubernetes, React, Spark",2024-10-02,CDI
+portail_A-2,Ingénieur BI,Startup,Fès,,"Kubernetes, Angular, Java, C#",2025-07-09,Stage
+portail_A-3,Développeur .NET,OCP,casa,Selon profil,"Power BI, Kubernetes, Python",06/06/2024,Stage
+portail_A-4,Data Scientist,Atos,Rabat,8000 - 18000 DH,"Power BI, Kubernetes, SQL",24/09/2024,CDD
+portail_A-5,Ingénieur BI,Startup,Casablanca,228 000 MAD/an,"Java, Angular, Spark, Docker",2025-09-04,CDI
+portail_A-6,Développeur Java,Capgemini,Casablanca,14k-16k MAD,"React, Kubernetes, Node.js",23/01/2025,CDD
+portail_A-7,Full stack developer,ONCF,Casablanca,180 000 MAD/an,"Azure, Power BI",29/01/2025,cdi
+portail_A-8,Full stack developer,ONCF,Casablanca,9000 - 11000 DH,"SQL, Python, Kubernetes, Java",2025-04-15,Stage
+portail_A-9,Dev React,Banque,Tanger,,"Node.js, SQL",22/12/2024,CDI
+portail_A-10,Ingénieur DevOps,Startup,casa,168 000 MAD/an,"React, SQL, Docker, Angular",2025-02-04,CDI
+portail_A-11,Data Analyst,Atos,Rabat,,"Angular, React, Java",20-12-24,CDI
+portail_A-12,Ingénieur DevOps,OCP,casa,23000 - 32000 DH,"React, Node.js, Spark, Angular",22-10-24,CDD
+portail_A-13,Développeur Full-Stack,Capgemini,Rabat,,"Python, Angular",27/09/2024,CDD
+portail_A-14,Data Scientist,Startup,Tanger,18000 - 23000 DH,"SQL, Java, React, Docker, Spark",16-06-25,CDI
+portail_A-15,Développeur Full-Stack,OCP,Remote,18000 - 25000 DH,"C#, React, Java, Azure",30-09-25,CDD
+portail_A-16,Full stack developer,Startup,Tanger,18k-19k MAD,"Java, Docker, Azure, React, Spark",26/07/2024,CDD
+portail_A-17,Data Scientist,Startup,Fès,,"C#, Power BI, Docker, React",01-06-24,CDI
+portail_A-18,Développeur .NET,Atos,Casablanca,264 000 MAD/an,"Kubernetes, C#, SQL",2024-11-17,CDI
+portail_A-19,Full stack developer,Capgemini,Rabat,Selon profil,"Spark, Node.js, Azure, Kubernetes, C#",2024-12-15,CDI
+portail_A-20,Développeur Full-Stack,Atos,Casablanca,132 000 MAD/an,"Java, Azure",2025-09-04,Stage
+portail_A-21,Développeur Java,Startup,casa,Selon profil,"Azure, C#, Python, SQL",19/04/2025,Freelance
+portail_A-22,Data Engineer,Banque,casa,,"C#, Java, Kubernetes, Power BI, Azure",11/05/2025,Freelance
+portail_A-23,Ingénieur DevOps,Startup,Tanger,10k-19k MAD,"Docker, SQL, React, Node.js, Python",2025-08-06,CDD
+portail_A-24,Dev React,Banque,Remote,,"Azure, C#, SQL, Docker, React",2025-09-20,CDD
+portail_A-25,Full stack developer,CGI,casa,Selon profil,"Java, Kubernetes, Docker, React, C#",13/03/2025,cdi
+portail_A-26,Développeur .NET,Banque,Remote,180 000 MAD/an,"Spark, React, Node.js",19-01-25,CDI
+portail_A-27,Ingénieur BI,Banque,Casablanca,21k-29k MAD,"Docker, C#, SQL",02-06-24,cdi
+portail_A-28,Dev React,Assurance,Casablanca,Selon profil,"Power BI, Docker, Java, Kubernetes",2025-09-28,CDD
+portail_A-29,Développeur .NET,ONCF,Fès,15k-24k MAD,"Python, SQL, C#",27-03-25,Freelance
+portail_A-30,Développeur Java,CGI,casa,17k-27k MAD,"C#, Python, Spark, Java",22/02/2025,CDI
+portail_A-31,Data Engineer,Assurance,Fès,Selon profil,"Python, Angular, Spark, Azure",13/09/2024,CDI
+portail_A-32,Développeur Java,OCP,Casablanca,17k-25k MAD,"Kubernetes, Java, Power BI",25-11-24,CDI
+portail_A-33,Full stack developer,Capgemini,Casablanca,9000 - 12000 DH,"Azure, Node.js, Python, Java, Kubernetes",14/09/2025,cdi
+portail_A-34,Full stack developer,OCP,Tanger,180 000 MAD/an,"C#, Kubernetes, SQL, Python",2025-08-19,Stage
+portail_A-35,Full stack developer,Banque,Casablanca,120 000 MAD/an,"Azure, Angular, SQL, Java, Spark",22-07-24,CDI
+portail_A-36,Dev React,Capgemini,casa,,"C#, Angular",2025-03-16,CDI
+portail_A-37,Ingénieur DevOps,CGI,Fès,13000 - 18000 DH,"Node.js, Spark, Java, Docker",13/01/2025,cdi
+portail_A-38,Développeur .NET,Assurance,Remote,228 000 MAD/an,"Node.js, Spark, Python, Azure",2024-06-20,CDD
+portail_A-39,Full stack developer,CGI,Remote,15k-22k MAD,"Java, Power BI, C#",21/05/2025,Freelance
+portail_A-40,Data Engineer,Atos,Tanger,252 000 MAD/an,"Kubernetes, Node.js, SQL, Docker, C#",19/06/2025,CDI
+portail_A-41,Data Engineer,ONCF,Rabat,,"Kubernetes, React, Java, Python, Power BI",17/07/2024,CDD
+portail_A-42,Data Analyst,Banque,Fès,22000 - 25000 DH,"Node.js, C#",2024-06-13,Stage
+portail_A-43,Data Scientist,OCP,Casablanca,120 000 MAD/an,"Azure, Python",10-10-24,cdi
+portail_A-44,Développeur Java,Banque,Fès,,"Angular, Docker, Spark, Power BI, Azure",29-12-24,cdi
+portail_A-45,Développeur Java,Capgemini,casa,,"Spark, Java, Azure",02/03/2025,Stage
+portail_A-46,Ingénieur DevOps,CGI,Fès,,"Python, Kubernetes",23-02-25,CDI
+portail_A-47,Data Analyst,Capgemini,Casablanca,Selon profil,"Java, Angular, React",2025-06-24,CDI
+portail_A-48,Ingénieur DevOps,Banque,Fès,Selon profil,"Azure, SQL, Spark, Power BI, React",26/07/2025,cdi
+portail_A-49,Ingénieur DevOps,OCP,Tanger,Selon profil,"Java, Node.js, Docker, Python",19-07-24,CDI
+portail_A-50,Full stack developer,CGI,Remote,,"Python, Power BI",2025-06-29,Stage
+portail_A-51,Data Engineer,Assurance,Remote,8k-15k MAD,"Java, Docker, Python, C#",04-07-24,CDI
+portail_A-52,Data Analyst,Atos,Remote,Selon profil,"Node.js, Azure, Python, SQL",11-09-25,CDD
+portail_A-53,Data Analyst,CGI,Fès,,"C#, React, Angular, Docker",08/05/2025,Freelance
+portail_A-54,Développeur Full-Stack,Banque,Tanger,96 000 MAD/an,"Angular, Spark, Power BI, Kubernetes, Azure",20/03/2025,CDD
+portail_A-55,Ingénieur BI,CGI,Rabat,11k-20k MAD,"C#, Power BI, Python, Kubernetes, Node.js",2025-09-03,CDD
+portail_A-56,Data Analyst,Assurance,Tanger,11k-15k MAD,"Power BI, Kubernetes, Angular",16/05/2025,CDD
+portail_A-57,Développeur Java,Startup,Casablanca,228 000 MAD/an,"Kubernetes, Python, Docker, Power BI, Spark",23-07-25,CDI
+portail_A-58,Ingénieur DevOps,Startup,casa,Selon profil,"React, SQL, Kubernetes, C#",2024-11-13,Freelance
+portail_A-59,Data Analyst,Startup,Remote,Selon profil,"Power BI, Python, Docker",10/07/2024,CDI
+portail_A-60,Data Scientist,ONCF,casa,21000 - 30000 DH,"Docker, Azure, Spark, React",14/09/2025,CDI
+portail_A-61,Développeur .NET,OCP,Casablanca,19k-23k MAD,"Node.js, Angular, React",27-01-25,Freelance
+portail_A-62,Data Analyst,Startup,Rabat,,"React, Power BI",05/04/2025,CDD
+portail_A-63,Data Analyst,Atos,Tanger,17k-23k MAD,"Python, Spark",04/11/2024,Freelance
+portail_A-64,Développeur Full-Stack,Assurance,Remote,23k-29k MAD,"Docker, Python",27-07-24,cdi
+portail_A-65,Développeur .NET,OCP,Tanger,25000 - 27000 DH,"Kubernetes, React, Docker",2024-08-10,cdi
+portail_A-66,Développeur .NET,Capgemini,Remote,Selon profil,"Power BI, C#",20/07/2024,CDI
+portail_A-67,Ingénieur BI,Startup,Tanger,8000 - 12000 DH,"Python, C#, Angular, Docker, Azure",11/12/2024,CDD
+portail_A-68,Dev React,OCP,Rabat,15000 - 17000 DH,"Kubernetes, Power BI, React",23-07-25,Stage
+portail_A-69,Développeur Java,ONCF,Tanger,,"SQL, Spark",10-09-25,cdi
+portail_A-70,Développeur .NET,Assurance,Rabat,Selon profil,"C#, Angular",05-08-25,CDD
+portail_A-71,Data Analyst,Banque,Remote,Selon profil,"React, Kubernetes, Azure, Python",2024-10-22,CDI
+portail_A-72,Développeur Full-Stack,CGI,Tanger,Selon profil,"Azure, Node.js",11/02/2025,Freelance
+portail_A-73,Ingénieur BI,Capgemini,casa,9000 - 10000 DH,"Java, Python, Spark, React, Azure",25-06-25,CDI
+portail_A-74,Full stack developer,Assurance,Rabat,Selon profil,"Power BI, SQL, Azure, Spark, Angular",02-12-24,cdi
+portail_A-75,Dev React,Assurance,casa,,"Spark, Power BI, SQL, Azure",18/02/2025,CDD
+portail_A-76,Ingénieur DevOps,Banque,Fès,192 000 MAD/an,"Node.js, Python, React, Docker",2024-06-03,Freelance
+portail_A-77,Développeur .NET,Startup,Remote,6000 - 10000 DH,"Angular, Python, Power BI",07/04/2025,CDI
+portail_A-78,Ingénieur BI,Capgemini,Tanger,Selon profil,"Power BI, Spark, Kubernetes, Java",11/07/2025,CDI
+portail_A-79,Dev React,Assurance,Casablanca,8k-14k MAD,"Angular, Power BI, Python",13/09/2025,Freelance
+portail_A-80,Data Analyst,CGI,Tanger,24000 - 26000 DH,"Docker, Azure, Node.js, SQL, React",2024-06-09,CDD
+portail_A-81,Développeur Full-Stack,Capgemini,Remote,Selon profil,"Python, SQL, Java, Node.js",24/05/2025,CDD
+portail_A-82,Développeur Java,ONCF,Rabat,13000 - 20000 DH,"Spark, Power BI, Docker, Java",07/01/2025,Stage
+portail_A-83,Développeur Full-Stack,Capgemini,Casablanca,,"SQL, Node.js, React",30-10-24,Stage
+portail_A-84,Développeur Java,Startup,casa,13000 - 17000 DH,"Angular, Kubernetes, Node.js, C#, Spark",09-08-24,CDD
+portail_A-85,Data Scientist,OCP,Casablanca,204 000 MAD/an,"C#, Power BI, SQL, Azure, Java",17/02/2025,Freelance
+portail_A-86,Développeur Full-Stack,Capgemini,Remote,,"Python, React, C#",20-01-25,Freelance
+portail_A-87,Data Scientist,OCP,Remote,240 000 MAD/an,"Java, Node.js, C#, Power BI, SQL",09/06/2024,CDD
+portail_A-88,Développeur .NET,CGI,Rabat,276 000 MAD/an,"Power BI, Azure, Python, Node.js",27/06/2024,CDI
+portail_A-89,Dev React,Banque,Tanger,,"Angular, Docker",23/08/2025,CDD
+portail_A-90,Data Analyst,Assurance,Remote,7000 - 11000 DH,"SQL, Python, Node.js, C#",30-05-25,Freelance
+portail_A-91,Data Scientist,Capgemini,Fès,Selon profil,"C#, Power BI",05/06/2025,CDD
+portail_A-92,Data Engineer,OCP,Tanger,13k-18k MAD,"Java, Python, Power BI, Angular, Azure",05/03/2025,CDI
+portail_A-93,Développeur Full-Stack,Banque,Remote,Selon profil,"SQL, Python, Angular, Spark",25-11-24,Stage
+portail_A-94,Dev React,Capgemini,Tanger,23000 - 33000 DH,"Python, Power BI",20/11/2024,cdi
+portail_A-95,Développeur .NET,Banque,Casablanca,6k-15k MAD,"Angular, Kubernetes, Node.js, C#, Python",2024-08-12,CDI
+portail_A-96,Data Analyst,OCP,Casablanca,16000 - 21000 DH,"Azure, React",04/09/2024,CDI
+portail_A-97,Développeur Java,CGI,Casablanca,14000 - 15000 DH,"C#, Kubernetes, Azure, Power BI, Docker",2025-06-27,cdi
+portail_A-98,Data Scientist,Banque,Remote,Selon profil,"Kubernetes, Power BI, React, SQL, Azure",22-07-25,Stage
+portail_A-99,Développeur Java,Banque,Rabat,Selon profil,"Java, SQL, C#",07/07/2024,CDI
+portail_A-100,Full stack developer,ONCF,casa,132 000 MAD/an,"Python, Azure",2024-06-28,cdi
+portail_A-101,Full stack developer,Capgemini,casa,9k-11k MAD,"Java, Docker",01/09/2025,Freelance
+portail_A-102,Ingénieur DevOps,Assurance,Rabat,,"SQL, Java, Python",2025-03-21,Freelance
+portail_A-103,Dev React,Atos,Tanger,168 000 MAD/an,"SQL, Java, Kubernetes, Azure",24/09/2025,cdi
+portail_A-104,Développeur Java,CGI,Tanger,24k-33k MAD,"Azure, Docker",2025-04-30,Freelance
+portail_A-105,Dev React,CGI,casa,Selon profil,"C#, Spark, Azure",07/06/2024,Freelance
+portail_A-106,Développeur Java,OCP,Rabat,,"Docker, Angular, C#, Kubernetes, Python",12-11-24,CDI
+portail_A-107,Développeur .NET,Atos,casa,22000 - 25000 DH,"Angular, Power BI, Java, Spark, C#",19-08-25,Stage
+portail_A-108,Ingénieur BI,CGI,Tanger,Selon profil,"Node.js, Kubernetes",2025-03-02,cdi
+portail_A-109,Ingénieur BI,Capgemini,Fès,24000 - 34000 DH,"React, SQL, Node.js, Docker",04/07/2024,cdi
+portail_A-110,Data Engineer,ONCF,Remote,264 000 MAD/an,"Java, Node.js, C#",2025-06-05,Freelance
+portail_A-111,Ingénieur DevOps,CGI,casa,Selon profil,"Angular, Power BI, Docker, Kubernetes",10-09-24,Freelance
+portail_A-112,Développeur .NET,Assurance,Casablanca,,"Azure, Spark",09/04/2025,CDI
+portail_A-113,Data Engineer,CGI,Casablanca,23000 - 30000 DH,"Node.js, Python, Spark, Java",13/01/2025,Stage
+portail_A-114,Dev React,Atos,Fès,14k-22k MAD,"Kubernetes, Spark, C#, Power BI",22-07-25,cdi
+portail_A-115,Développeur Full-Stack,CGI,Rabat,Selon profil,"Spark, SQL, Kubernetes, Python",07/02/2025,Freelance
+portail_A-116,Développeur .NET,OCP,Remote,,"Java, Python, Kubernetes, Angular, Spark",16/09/2024,Stage
+portail_A-117,Data Engineer,Banque,Fès,10000 - 16000 DH,"Node.js, Java, Power BI",16-06-24,Stage
+portail_A-118,Data Scientist,Banque,Rabat,,"Spark, Docker, React, C#, Kubernetes",2025-06-24,Stage
+portail_A-119,Ingénieur BI,ONCF,Tanger,21k-29k MAD,"SQL, Docker, Azure, Spark, Power BI",07-03-25,CDI
+portail_A-120,Ingénieur DevOps,Startup,Tanger,108 000 MAD/an,"Kubernetes, Python, C#, Spark, SQL",15-09-25,cdi
+portail_A-121,Data Scientist,Banque,Tanger,Selon profil,"SQL, Spark",31-08-24,Freelance
+portail_A-122,Ingénieur BI,ONCF,casa,Selon profil,"Python, Node.js, SQL",07-08-24,cdi
+portail_A-123,Développeur Full-Stack,CGI,Fès,,"Java, Angular",2025-01-02,Freelance
+portail_A-124,Full stack developer,Startup,Fès,14000 - 24000 DH,"Angular, React, Azure, Power BI, Java",2024-08-30,Freelance
+portail_A-125,Développeur .NET,Capgemini,casa,Selon profil,"Spark, Azure, SQL",15/05/2025,CDI
+portail_A-126,Développeur Java,Banque,Rabat,8k-12k MAD,"Azure, Docker, Python",17/06/2024,CDI
+portail_A-127,Développeur Java,ONCF,Rabat,,"Angular, C#, Power BI, Spark",13-02-25,Freelance
+portail_A-128,Data Scientist,Capgemini,Fès,,"Python, Java, Node.js, SQL",2025-07-08,CDI
+portail_A-129,Full stack developer,CGI,Fès,11000 - 20000 DH,"React, Python, Java, Spark",05/06/2025,CDI
+portail_A-130,Data Scientist,Assurance,Fès,,"Python, SQL, Power BI, Angular, Azure",16-04-25,Stage
+portail_A-131,Développeur .NET,Capgemini,Casablanca,22k-31k MAD,"Kubernetes, Java, Angular, Python, Spark",2025-06-06,Freelance
+portail_A-132,Ingénieur BI,Capgemini,Rabat,14k-16k MAD,"React, C#, Spark, Azure, Angular",2025-04-08,Freelance
+portail_A-133,Ingénieur BI,Startup,casa,264 000 MAD/an,"Java, Spark",07/11/2024,CDI
+portail_A-134,Data Analyst,Atos,Fès,,"Java, C#",19/10/2024,cdi
+portail_A-135,Data Scientist,Startup,casa,264 000 MAD/an,"Power BI, C#, Azure, Spark, Python",2024-12-01,Freelance
+portail_A-136,Ingénieur BI,Assurance,Remote,6000 - 11000 DH,"Power BI, Docker, React, SQL, Node.js",2024-11-21,Freelance
+portail_A-137,Dev React,Atos,Casablanca,Selon profil,"Power BI, C#, Java",27/03/2025,Freelance
+portail_A-138,Full stack developer,ONCF,casa,252 000 MAD/an,"Angular, C#, Node.js, React",28-02-25,Stage
+portail_A-139,Dev React,Startup,Casablanca,72 000 MAD/an,"Azure, Angular, Java, Spark, Docker",02-02-25,cdi
+portail_A-140,Dev React,Capgemini,Remote,Selon profil,"Power BI, C#, React, Python",13/10/2024,Stage
+portail_A-141,Dev React,Atos,Remote,,"Python, Angular, Node.js, Spark",2024-07-04,CDI
+portail_A-142,Ingénieur DevOps,Assurance,Fès,25000 - 29000 DH,"SQL, Kubernetes, Spark",2025-08-11,cdi
+portail_A-143,Ingénieur BI,CGI,Casablanca,18k-21k MAD,"Angular, Python",2024-06-03,Stage
+portail_A-144,Ingénieur DevOps,Assurance,Rabat,276 000 MAD/an,"Azure, SQL",23/09/2025,CDD
+portail_A-145,Data Engineer,Capgemini,Remote,13000 - 21000 DH,"Kubernetes, SQL, C#",25-09-25,CDD
+portail_A-146,Data Engineer,Assurance,Rabat,252 000 MAD/an,"Angular, Power BI",2025-04-11,cdi
+portail_A-147,Développeur Java,ONCF,Rabat,288 000 MAD/an,"Docker, Python, Spark, Node.js",12/09/2024,CDD
+portail_A-148,Ingénieur DevOps,Startup,Casablanca,Selon profil,"Angular, Docker, Spark",10/06/2024,Stage
+portail_A-149,Data Scientist,Capgemini,Rabat,Selon profil,"Python, React, Angular, SQL, Kubernetes",28/07/2025,CDI
+portail_A-150,Full stack developer,OCP,Fès,Selon profil,"Python, Kubernetes, Spark, Java, Azure",2024-08-29,cdi
+portail_A-151,Ingénieur BI,Banque,casa,Selon profil,"React, Spark, Java, C#",2025-01-08,Freelance
+portail_A-152,Data Scientist,CGI,casa,Selon profil,"Python, Spark, Power BI, Java",2025-09-28,CDI
+portail_A-153,Data Analyst,Banque,casa,25000 - 27000 DH,"Spark, Azure, Java",2024-10-31,cdi
+portail_A-154,Développeur Full-Stack,Capgemini,Casablanca,22000 - 24000 DH,"React, C#",2025-09-24,CDI
+portail_A-155,Ingénieur BI,Startup,Remote,300 000 MAD/an,"Azure, Kubernetes, Spark",14-12-24,CDI
+portail_A-156,Dev React,OCP,Remote,19k-26k MAD,"Node.js, Azure",10-06-25,Freelance
+portail_A-157,Full stack developer,OCP,casa,168 000 MAD/an,"C#, Spark, SQL, Docker",12-03-25,Freelance
+portail_A-158,Full stack developer,CGI,Casablanca,Selon profil,"C#, Node.js, Kubernetes, Azure",20/01/2025,CDD
+portail_A-159,Ingénieur DevOps,Atos,Tanger,10k-18k MAD,"Kubernetes, C#, Power BI, Spark",16-11-24,Stage
+portail_A-160,Développeur .NET,Assurance,Fès,12k-13k MAD,"Azure, SQL, Docker, Python",18-09-25,CDD
+portail_A-161,Ingénieur BI,CGI,casa,13k-14k MAD,"Docker, Spark",29/01/2025,CDD
+portail_A-162,Ingénieur DevOps,Banque,Casablanca,72 000 MAD/an,"Angular, Java",2025-06-21,CDI
+portail_A-163,Développeur .NET,Startup,casa,12000 - 15000 DH,"C#, Azure",21-07-25,CDD
+portail_A-164,Data Scientist,Capgemini,Casablanca,Selon profil,"Docker, Power BI, Python",27-11-24,CDD
+portail_A-165,Développeur Full-Stack,OCP,Remote,22k-29k MAD,"Angular, Java, Power BI, Azure, Kubernetes",16/12/2024,Freelance
+portail_A-166,Data Engineer,Assurance,Remote,144 000 MAD/an,"Kubernetes, Java, Python",12-06-25,Stage
+portail_A-167,Développeur .NET,Assurance,casa,,"SQL, Node.js, C#",2024-09-29,Stage
+portail_A-168,Data Analyst,Banque,casa,,"C#, Python, Power BI, SQL, Spark",20-12-24,Freelance
+portail_A-169,Data Engineer,OCP,Casablanca,Selon profil,"Power BI, SQL, Node.js",06-06-24,CDD
+portail_A-170,Full stack developer,CGI,Remote,Selon profil,"React, Java, Docker, C#",2025-06-15,CDD
+portail_A-171,Ingénieur BI,Assurance,Rabat,18k-26k MAD,"Power BI, Kubernetes, SQL",2024-11-13,Stage
+portail_A-172,Full stack developer,Capgemini,Rabat,Selon profil,"Spark, Python, React, C#",19-06-24,cdi
+portail_A-173,Dev React,OCP,Fès,,"Python, C#, Java, Kubernetes",2024-07-16,CDD
+portail_A-174,Dev React,CGI,Fès,,"Spark, C#, Node.js",23/09/2025,CDD
+portail_A-175,Data Engineer,OCP,Fès,12k-19k MAD,"Kubernetes, Power BI, Angular",29-07-24,Stage
+portail_A-176,Data Engineer,Atos,Remote,120 000 MAD/an,"Azure, Java",03-07-24,CDI
+portail_A-177,Full stack developer,Atos,Fès,240 000 MAD/an,"Java, Docker, Power BI, React",2024-11-23,CDD
+portail_A-178,Développeur Java,OCP,Rabat,,"React, Kubernetes, Spark, Java",21-06-24,Freelance
+portail_A-179,Ingénieur DevOps,Assurance,Casablanca,168 000 MAD/an,"Kubernetes, Java, Spark, Python, SQL",10/02/2025,CDI
+portail_A-180,Data Analyst,CGI,Rabat,24k-27k MAD,"Angular, Spark, SQL",21-06-24,cdi
+portail_A-181,Ingénieur DevOps,OCP,Tanger,,"Angular, Power BI",2025-04-03,cdi
+portail_A-182,Développeur Java,CGI,casa,Selon profil,"C#, Docker",27-10-24,CDD
+portail_A-183,Data Analyst,OCP,Remote,24000 - 29000 DH,"SQL, Angular, Node.js, Docker",25-07-25,Stage
+portail_A-184,Développeur .NET,OCP,Casablanca,,"C#, Power BI, Docker, Azure, React",08-11-24,cdi
+portail_A-185,Ingénieur BI,Startup,Rabat,14000 - 21000 DH,"Angular, Node.js, Power BI",22/08/2025,Freelance
+portail_A-186,Développeur Full-Stack,OCP,Rabat,,"Java, Azure",07/09/2025,Stage
+portail_A-187,Développeur .NET,Startup,Remote,Selon profil,"C#, Docker, Java, Azure, Kubernetes",17/09/2025,Freelance
+portail_A-188,Développeur .NET,Banque,casa,6000 - 11000 DH,"Power BI, Azure",10-01-25,cdi
+portail_A-189,Data Scientist,Assurance,Rabat,,"Docker, Spark, Python",03-05-25,CDD
+portail_A-190,Développeur .NET,OCP,Fès,6000 - 12000 DH,"Docker, Spark, Node.js",23/04/2025,Freelance
+portail_A-191,Data Analyst,OCP,Casablanca,,"React, C#",01/07/2025,CDI
+portail_A-192,Data Scientist,OCP,casa,,"Angular, Spark, Node.js",25/09/2025,CDI
+portail_A-193,Développeur Full-Stack,Startup,casa,,"Node.js, Azure, React, C#",10-06-24,Stage
+portail_A-194,Full stack developer,CGI,Rabat,Selon profil,"Azure, Angular, Java, Node.js, Power BI",01/09/2025,CDD
+portail_A-195,Data Scientist,OCP,Fès,10k-15k MAD,"Spark, Power BI, Angular, Azure",17/12/2024,Stage
+portail_A-196,Data Analyst,Banque,Rabat,,"Docker, Angular, Azure, Java",2024-11-16,CDD
+portail_A-197,Full stack developer,Atos,Casablanca,Selon profil,"C#, Azure, Node.js, Power BI, Docker",15/12/2024,cdi
+portail_A-198,Ingénieur DevOps,ONCF,Rabat,,"Spark, Java, Power BI",2024-11-15,CDI
+portail_A-199,Full stack developer,Assurance,Rabat,25000 - 30000 DH,"Java, Docker, Kubernetes, Python",07/08/2025,CDD
+portail_A-200,Développeur Full-Stack,OCP,Tanger,19000 - 21000 DH,"SQL, Docker, C#, Azure",23-08-24,cdi
+portail_A-201,Développeur Java,OCP,Fès,10000 - 17000 DH,"Docker, Node.js",01-07-24,cdi
+portail_A-202,Développeur .NET,Capgemini,Fès,7000 - 8000 DH,"Docker, C#, Angular",03-06-24,CDD
+portail_A-203,Développeur Java,OCP,Casablanca,Selon profil,"Kubernetes, C#",2025-04-25,Stage
+portail_A-204,Développeur Java,Banque,casa,7000 - 10000 DH,"Spark, Docker, Angular, SQL, Azure",13-08-25,cdi
+portail_A-205,Développeur Java,Startup,casa,25k-26k MAD,"Azure, Python, React, C#, Angular",04/12/2024,cdi
+portail_A-206,Dev React,Banque,Tanger,24000 - 34000 DH,"Docker, Kubernetes, Node.js",2025-08-25,Freelance
+portail_A-207,Data Scientist,ONCF,Rabat,,"Docker, React",19/04/2025,Stage
+portail_A-208,Développeur Java,Capgemini,casa,Selon profil,"Spark, Docker, Azure, C#",2024-08-24,CDD
+portail_A-209,Data Analyst,Startup,Casablanca,9000 - 14000 DH,"Power BI, Node.js",26/06/2025,CDI
+portail_A-210,Dev React,OCP,casa,7000 - 10000 DH,"C#, Java, React, Angular",2025-08-05,CDI
+portail_A-211,Data Engineer,OCP,Remote,,"Angular, SQL, Java, Docker, Spark",28-12-24,cdi
+portail_A-212,Développeur Full-Stack,Capgemini,Casablanca,Selon profil,"Power BI, SQL",06-02-25,CDD
+portail_A-213,Data Analyst,CGI,Casablanca,Selon profil,"Java, Python",2025-01-16,CDD
+portail_A-214,Dev React,OCP,casa,20k-26k MAD,"SQL, Angular, React, Node.js, Python",2025-09-08,CDD
+portail_A-215,Développeur .NET,Assurance,Rabat,300 000 MAD/an,"Node.js, Spark, Kubernetes, C#",20-10-24,CDI
+portail_A-216,Dev React,Atos,Rabat,7k-10k MAD,"React, Angular, Docker, Kubernetes",29/08/2025,Freelance
+portail_A-217,Développeur Full-Stack,ONCF,Fès,,"Node.js, Java",2025-06-02,Freelance
+portail_A-218,Data Scientist,Assurance,Fès,8000 - 10000 DH,"Python, Java, Azure",2025-08-20,CDD
+portail_A-219,Data Analyst,CGI,casa,23k-30k MAD,"Python, Java",30/07/2024,cdi
+portail_A-220,Développeur Java,Atos,Tanger,,"Java, Azure, Python, C#, React",26/07/2025,CDD
+portail_A-221,Ingénieur DevOps,Atos,Rabat,,"Spark, Angular, Node.js, React",03/08/2025,CDI
+portail_A-222,Développeur .NET,Startup,Rabat,Selon profil,"Angular, Azure",2024-06-25,cdi
+portail_A-223,Développeur .NET,Capgemini,Tanger,,"Kubernetes, Azure, Docker, Java, SQL",08/02/2025,cdi
+portail_A-224,Data Engineer,Atos,Remote,132 000 MAD/an,"Azure, Kubernetes, Java",24/09/2025,Stage
+portail_A-225,Ingénieur BI,OCP,Tanger,,"Java, Kubernetes, Power BI, Spark, Azure",10/01/2025,Freelance
+portail_A-226,Dev React,OCP,casa,,"Java, C#, Power BI",27/03/2025,CDI
+portail_A-227,Ingénieur DevOps,Capgemini,Rabat,18000 - 21000 DH,"Azure, SQL, Power BI, Node.js, Spark",2025-07-30,Stage
+portail_A-228,Développeur Java,CGI,Tanger,Selon profil,"Azure, Docker, SQL, Power BI, Angular",09-10-24,cdi
+portail_A-229,Data Scientist,OCP,Fès,Selon profil,"Power BI, Java",2024-10-22,CDI
+portail_A-230,Data Scientist,Atos,casa,96 000 MAD/an,"Java, Node.js, Angular, C#",24/07/2025,CDD
+portail_A-231,Ingénieur DevOps,ONCF,casa,Selon profil,"Angular, C#, Docker, Java",2024-08-06,Freelance
+portail_A-232,Développeur .NET,Startup,Casablanca,228 000 MAD/an,"Spark, Power BI, Java, React, Python",30/04/2025,Freelance
+portail_A-233,Full stack developer,Assurance,Rabat,Selon profil,"C#, SQL, Python, Angular",15/12/2024,CDD
+portail_A-234,Data Scientist,Startup,Remote,14k-18k MAD,"Python, Docker, Spark, React",05-03-25,Stage
+portail_A-235,Ingénieur DevOps,Startup,Remote,Selon profil,"Spark, Docker",19/11/2024,Stage
+portail_A-236,Data Engineer,Banque,Rabat,Selon profil,"Kubernetes, React, Azure, Spark",15-03-25,Stage
+portail_A-237,Dev React,ONCF,Remote,Selon profil,"Docker, Azure",05-07-25,cdi
+portail_A-238,Ingénieur DevOps,OCP,Fès,Selon profil,"Angular, Docker, Java, SQL",06-07-24,Freelance
+portail_A-239,Full stack developer,Capgemini,Remote,84 000 MAD/an,"Java, Node.js",13/06/2025,Freelance
+portail_A-240,Full stack developer,Atos,Casablanca,22000 - 27000 DH,"React, Angular, Power BI, Spark",02/11/2024,cdi
+portail_A-241,Data Analyst,Capgemini,Rabat,276 000 MAD/an,"C#, React",23/07/2024,CDD
+portail_A-242,Data Analyst,ONCF,Casablanca,288 000 MAD/an,"Power BI, Node.js, Angular",09/07/2025,CDD
+portail_A-243,Développeur Full-Stack,CGI,Rabat,15k-17k MAD,"Azure, Angular, Power BI, Kubernetes, Docker",15/08/2024,Freelance
+portail_A-244,Ingénieur DevOps,CGI,Fès,22k-25k MAD,"Docker, Python, C#",2024-11-28,CDI
+portail_A-245,Ingénieur BI,Capgemini,casa,,"Python, React, Kubernetes, Azure, Angular",2024-09-15,cdi
+portail_A-246,Data Engineer,OCP,Rabat,25k-29k MAD,"Python, React, Angular, Docker",2024-08-22,cdi
+portail_A-247,Data Scientist,ONCF,Casablanca,180 000 MAD/an,"Docker, Java, Kubernetes",2025-08-15,CDI
+portail_A-248,Data Engineer,CGI,casa,22000 - 28000 DH,"Kubernetes, Angular, Azure, Docker",30/03/2025,CDD
+portail_A-249,Développeur Full-Stack,OCP,Casablanca,,"React, SQL",21/03/2025,CDI
+portail_A-250,Développeur Java,CGI,Rabat,16k-18k MAD,"Azure, Spark, React",08-06-24,CDD
+portail_A-251,Data Scientist,Capgemini,Tanger,8k-9k MAD,"SQL, C#, Java, Node.js",08-05-25,CDI
+portail_A-252,Développeur .NET,Startup,Remote,,"Kubernetes, Java, Angular",18-08-25,cdi
+portail_A-253,Data Engineer,Atos,Casablanca,,"React, Spark, Java, Power BI, Docker",13-02-25,cdi
+portail_A-254,Data Analyst,Atos,casa,16k-17k MAD,"Docker, Power BI",22-02-25,Stage
+portail_A-255,Développeur Java,Capgemini,Remote,17000 - 25000 DH,"Power BI, Java, Node.js, Angular, React",30/06/2024,Freelance
+portail_A-256,Développeur Full-Stack,Assurance,Remote,19k-27k MAD,"C#, Node.js, Azure",27/08/2024,Stage
+portail_A-257,Data Scientist,Startup,Tanger,,"React, Python, Spark, Node.js, Docker",18/07/2025,Stage
+portail_A-258,Développeur Full-Stack,ONCF,Casablanca,Selon profil,"Kubernetes, C#, SQL, React",01/10/2024,Stage
+portail_A-259,Ingénieur BI,Banque,Tanger,14k-18k MAD,"Node.js, C#, Azure, Spark, SQL",2025-06-01,CDI
+portail_A-260,Développeur Full-Stack,Atos,Rabat,96 000 MAD/an,"Java, Node.js, Spark",2025-05-26,CDD
+portail_A-261,Ingénieur DevOps,Assurance,Rabat,10000 - 12000 DH,"C#, Kubernetes, Power BI, Python",2024-09-29,Stage
+portail_A-262,Ingénieur DevOps,Capgemini,casa,,"Azure, Kubernetes",2025-03-15,cdi
+portail_A-263,Data Analyst,CGI,Remote,Selon profil,"SQL, Angular, Docker, Node.js, Kubernetes",2024-11-15,Freelance
+portail_A-264,Full stack developer,ONCF,Remote,84 000 MAD/an,"C#, React, Azure, Spark",05/05/2025,CDD
+portail_A-265,Développeur .NET,ONCF,Casablanca,,"Python, Angular",07/03/2025,cdi
+portail_A-266,Ingénieur DevOps,Capgemini,casa,Selon profil,"Kubernetes, Power BI, Docker, Angular, Java",2025-05-30,cdi
+portail_A-267,Développeur Java,CGI,Rabat,180 000 MAD/an,"Docker, Angular",2025-09-11,CDI
+portail_A-268,Dev React,OCP,casa,17000 - 27000 DH,"Java, Spark, Angular, Docker, SQL",01/04/2025,Stage
+portail_A-269,Développeur Java,Startup,Fès,22k-29k MAD,"React, Java",02/04/2025,Freelance
+portail_A-270,Data Scientist,CGI,casa,6k-11k MAD,"Power BI, Docker, React, Spark, Angular",31-01-25,CDI
+portail_A-271,Développeur .NET,OCP,Fès,6000 - 12000 DH,"Power BI, Kubernetes, Java, Docker",24-04-25,cdi
+portail_A-272,Data Engineer,Banque,casa,8000 - 13000 DH,"Java, Azure, Angular, Kubernetes, Spark",2024-09-07,cdi
+portail_A-273,Développeur Full-Stack,ONCF,Tanger,,"Java, Kubernetes, Power BI, Docker",15-12-24,Stage
+portail_A-274,Data Engineer,Atos,Fès,Selon profil,"Kubernetes, Node.js",01-10-24,Stage
+portail_A-275,Ingénieur BI,Startup,Casablanca,,"Azure, Power BI, Angular",20-11-24,cdi
+portail_A-276,Développeur Full-Stack,Banque,casa,12k-17k MAD,"Kubernetes, Docker",24-09-24,cdi
+portail_A-277,Ingénieur DevOps,ONCF,Tanger,24000 - 31000 DH,"Python, Docker",10-02-25,cdi
+portail_A-278,Data Engineer,Banque,Rabat,Selon profil,"C#, Spark, Kubernetes, SQL, Angular",2024-10-16,CDI
+portail_A-279,Ingénieur BI,ONCF,Rabat,Selon profil,"Angular, React, SQL",22/11/2024,cdi
+portail_A-280,Développeur Java,Banque,Fès,252 000 MAD/an,"React, Python, Angular, Power BI, C#",2025-01-25,CDI
+portail_A-281,Data Scientist,ONCF,Remote,,"Kubernetes, Angular, Azure",17-12-24,CDI
+portail_A-282,Ingénieur BI,Banque,Casablanca,72 000 MAD/an,"React, Angular, Docker, Node.js",2025-06-09,cdi
+portail_A-283,Data Scientist,Assurance,Rabat,12000 - 18000 DH,"Java, Docker, Spark, Power BI, Angular",2025-06-07,CDI
+portail_A-284,Data Engineer,Banque,Casablanca,,"Java, Docker, Node.js, React",16-06-25,CDI
+portail_A-285,Data Analyst,Banque,Remote,,"Kubernetes, C#, Docker, Power BI, Spark",07-11-24,Stage
+portail_A-286,Développeur Java,Capgemini,casa,,"Azure, Angular",10-04-25,CDI
+portail_A-287,Full stack developer,CGI,Rabat,15000 - 22000 DH,"Docker, React, SQL, Java",11/09/2025,CDD
+portail_A-288,Ingénieur BI,Banque,Rabat,228 000 MAD/an,"Java, Docker, Kubernetes, Angular, React",26-10-24,Freelance
+portail_A-289,Développeur Full-Stack,Banque,Remote,6k-7k MAD,"Azure, SQL, Java",15-02-25,Stage
+portail_A-290,Full stack developer,Banque,Rabat,18000 - 26000 DH,"SQL, Java, Angular, Power BI, React",2025-09-20,CDD
+portail_A-291,Ingénieur DevOps,Atos,Rabat,Selon profil,"React, Kubernetes, Python, Azure",05/07/2024,CDD
+portail_A-292,Full stack developer,ONCF,Remote,Selon profil,"Azure, Power BI",12/10/2024,CDD
+portail_A-293,Ingénieur DevOps,Capgemini,Fès,Selon profil,"Docker, Java, Spark",03-08-24,CDI
+portail_A-294,Ingénieur BI,Capgemini,Casablanca,Selon profil,"Node.js, SQL, Azure, React, Docker",2025-04-23,Freelance
+portail_A-295,Développeur Full-Stack,Assurance,Remote,20k-29k MAD,"Angular, Docker, Kubernetes",16/08/2024,Freelance
+portail_A-296,Développeur .NET,Banque,Tanger,,"Spark, Azure",2024-11-21,CDD
+portail_A-297,Data Scientist,ONCF,Casablanca,9k-17k MAD,"Docker, Python, C#, Java",22-01-25,cdi
+portail_A-298,Ingénieur BI,Startup,Fès,20000 - 22000 DH,"Power BI, Angular, Docker, Spark, Azure",24-11-24,CDD
+portail_A-299,Ingénieur BI,Assurance,Tanger,Selon profil,"C#, Power BI, Azure, React, Docker",2025-03-03,CDD
+portail_A-300,Data Engineer,Atos,Fès,8000 - 18000 DH,"Node.js, C#, Java",13-08-25,Freelance
+portail_A-301,Data Analyst,CGI,Casablanca,,"SQL, React, Java, Kubernetes, Spark",2025-02-12,Freelance
+portail_A-302,Ingénieur DevOps,Atos,casa,120 000 MAD/an,"Azure, C#, Angular, React",23/08/2024,cdi
+portail_A-303,Développeur Java,Startup,Rabat,Selon profil,"Power BI, Node.js",10/05/2025,CDI
+portail_A-304,Ingénieur BI,Atos,Rabat,96 000 MAD/an,"Power BI, React, SQL, Spark",16-11-24,CDI
+portail_A-305,Data Scientist,ONCF,Casablanca,10k-20k MAD,"Java, Docker, Azure, Python, Node.js",28-05-25,Freelance
+portail_A-306,Ingénieur BI,Banque,Casablanca,Selon profil,"Docker, SQL, Angular, Power BI, Kubernetes",19-10-24,CDD
+portail_A-307,Data Scientist,ONCF,Tanger,,"Azure, Python, Power BI",2025-08-09,Stage
+portail_A-308,Data Engineer,ONCF,Casablanca,16k-20k MAD,"Azure, SQL, React, Spark",04/02/2025,Stage
+portail_A-309,Ingénieur DevOps,Banque,Remote,25000 - 27000 DH,"Azure, Angular, Python, Docker, Spark",19/06/2024,CDI
+portail_A-310,Développeur .NET,Assurance,Fès,22000 - 29000 DH,"Azure, Kubernetes, Spark, Python",10/07/2025,Stage
+portail_A-311,Développeur Java,Startup,casa,Selon profil,"Azure, Kubernetes, Power BI, SQL",16-07-24,Freelance
+portail_A-312,Dev React,Capgemini,Casablanca,Selon profil,"React, C#, Java",2024-08-14,cdi
+portail_A-313,Ingénieur DevOps,CGI,Tanger,Selon profil,"Docker, Python, Java, Power BI, Azure",2024-11-03,Freelance
+portail_A-314,Data Scientist,Banque,Fès,20000 - 24000 DH,"Azure, Python, Power BI",04-06-25,CDD
+portail_A-315,Développeur Full-Stack,Atos,casa,,"Java, Azure, SQL",2024-06-15,Freelance
+portail_A-316,Développeur Full-Stack,OCP,Remote,14k-19k MAD,"Power BI, Java, C#",18-07-25,CDD
+portail_A-317,Data Analyst,Capgemini,Tanger,,"Java, Kubernetes, Python",08/08/2025,CDD
+portail_A-318,Data Engineer,Capgemini,Tanger,16k-21k MAD,"React, Kubernetes, Node.js, Python, SQL",14/08/2025,CDD
+portail_A-319,Data Scientist,Assurance,Fès,22000 - 26000 DH,"Spark, C#, Python, Power BI",2025-02-16,Freelance
+portail_A-320,Full stack developer,CGI,Remote,Selon profil,"C#, Spark, Python",15-11-24,CDI
+portail_A-321,Dev React,CGI,Tanger,21k-25k MAD,"Java, Node.js, Kubernetes, C#, Docker",26/08/2025,Stage
+portail_A-322,Développeur Full-Stack,ONCF,Rabat,264 000 MAD/an,"Python, Angular",16-07-25,CDD
+portail_A-323,Développeur Java,OCP,casa,276 000 MAD/an,"Docker, Python, Angular, Spark, Node.js",06/09/2024,CDI
+portail_A-324,Data Scientist,CGI,Rabat,168 000 MAD/an,"React, Spark, Azure, Java, Angular",03-02-25,cdi
+portail_A-325,Ingénieur DevOps,Capgemini,Remote,Selon profil,"Spark, Node.js, Azure",12-08-25,CDD
+portail_A-326,Data Analyst,OCP,Casablanca,22k-23k MAD,"Angular, Docker, React, Power BI, SQL",2024-12-07,cdi
+portail_A-327,Développeur Full-Stack,Atos,casa,,"SQL, Node.js, Kubernetes, React",2024-10-27,cdi
+portail_A-328,Data Analyst,Startup,Fès,9000 - 16000 DH,"Spark, Docker, SQL",15-06-24,Freelance
+portail_A-329,Dev React,OCP,Fès,252 000 MAD/an,"React, Docker, Node.js, Kubernetes, Power BI",14/02/2025,Stage
+portail_A-330,Ingénieur DevOps,Banque,Rabat,19k-21k MAD,"Node.js, SQL, Azure, Kubernetes",2024-06-30,Freelance
+portail_A-331,Ingénieur DevOps,Atos,Rabat,15k-19k MAD,"Angular, Kubernetes, Node.js, SQL, Power BI",02-12-24,cdi
+portail_A-332,Développeur .NET,OCP,Fès,11000 - 15000 DH,"React, Spark, Java, Docker",2025-07-03,CDD
+portail_A-333,Développeur Full-Stack,Banque,Casablanca,192 000 MAD/an,"Kubernetes, Java, C#, Power BI, React",2025-05-08,CDD
+portail_A-334,Développeur .NET,ONCF,Casablanca,Selon profil,"Kubernetes, Angular, C#, Java, Spark",2025-01-18,Freelance
+portail_A-335,Data Analyst,CGI,Casablanca,13000 - 14000 DH,"Spark, Power BI",2024-11-11,CDI
+portail_A-336,Full stack developer,Banque,Remote,204 000 MAD/an,"Spark, Kubernetes, Power BI, SQL, Java",22/11/2024,Stage
+portail_A-337,Développeur Full-Stack,CGI,Tanger,Selon profil,"Azure, SQL, Java, Python, C#",2025-04-26,CDI
+portail_A-338,Ingénieur BI,OCP,Remote,,"C#, Azure, Power BI",2025-03-30,cdi
+portail_A-339,Data Engineer,OCP,Fès,204 000 MAD/an,"Docker, Node.js, Azure",26/11/2024,Freelance
+portail_A-340,Développeur Java,Capgemini,casa,,"Docker, SQL",2024-06-08,Stage
+portail_A-341,Développeur Java,ONCF,Casablanca,20000 - 26000 DH,"React, Python",2024-09-10,CDD
+portail_A-342,Dev React,CGI,Rabat,,"Azure, Python, Kubernetes",25/08/2025,CDD
+portail_A-343,Data Scientist,Atos,Tanger,,"Azure, C#",21-07-24,Freelance
+portail_A-344,Data Engineer,Startup,Fès,13k-15k MAD,"Spark, Node.js, Azure, React",25/12/2024,Stage
+portail_A-345,Ingénieur DevOps,Atos,casa,Selon profil,"Azure, SQL, C#, Kubernetes, React",16/07/2025,Stage
+portail_A-346,Full stack developer,OCP,Rabat,,"React, Angular, Python, Kubernetes",03/07/2025,Freelance
+portail_A-347,Data Analyst,Banque,Remote,,"React, Java, Spark, Docker, Power BI",20/04/2025,Stage
+portail_A-348,Développeur .NET,Atos,Rabat,180 000 MAD/an,"Docker, Java, Angular, React",11/06/2024,Freelance
+portail_A-349,Développeur Java,Banque,Casablanca,12000 - 21000 DH,"C#, Spark, Docker, Java, Power BI",27/08/2025,cdi
+portail_A-350,Développeur .NET,Atos,Remote,,"C#, SQL, Spark, Kubernetes, Power BI",2025-02-26,CDD
+portail_A-351,Développeur Full-Stack,Banque,casa,14k-15k MAD,"C#, Kubernetes, React, Angular, SQL",14/02/2025,Freelance
+portail_A-352,Data Engineer,CGI,Fès,,"Java, Python",22/07/2025,cdi
+portail_A-353,Data Scientist,Capgemini,Rabat,192 000 MAD/an,"React, Angular, Power BI, Node.js",2025-05-30,cdi
+portail_A-354,Full stack developer,ONCF,Tanger,Selon profil,"C#, Spark, Java, Angular, SQL",10/07/2024,cdi
+portail_A-355,Développeur Full-Stack,Banque,casa,Selon profil,"Docker, SQL, Python, Node.js",23-07-24,CDD
+portail_A-356,Data Engineer,Assurance,Casablanca,108 000 MAD/an,"Azure, Power BI, Kubernetes",27-08-24,Stage
+portail_A-357,Développeur .NET,Capgemini,Fès,264 000 MAD/an,"Spark, Java, React",16-06-24,cdi
+portail_A-358,Ingénieur DevOps,Assurance,Casablanca,,"Node.js, Angular, React",22-01-25,cdi
+portail_A-359,Full stack developer,CGI,Tanger,17000 - 24000 DH,"Angular, React, C#, Node.js",20/11/2024,Stage
+portail_A-360,Développeur Full-Stack,OCP,Rabat,,"Angular, React",2025-07-05,Stage
+portail_A-361,Développeur Java,Atos,casa,252 000 MAD/an,"Kubernetes, Spark",2025-06-08,CDD
+portail_A-362,Data Analyst,Startup,Rabat,Selon profil,"Kubernetes, Spark, Docker",28-01-25,cdi
+portail_A-363,Dev React,Banque,Remote,14000 - 20000 DH,"Kubernetes, Python, React, Angular, Java",2025-05-03,Stage
+portail_A-364,Développeur Full-Stack,Assurance,Casablanca,Selon profil,"Power BI, React, Angular",2024-11-04,Freelance
+portail_A-365,Dev React,OCP,Rabat,23000 - 28000 DH,"Python, C#, Kubernetes, Docker, Azure",30/07/2024,cdi
+portail_A-366,Data Scientist,ONCF,Tanger,Selon profil,"Java, C#",13/09/2024,Stage
+portail_A-367,Dev React,OCP,Rabat,144 000 MAD/an,"SQL, Angular, C#, React, Power BI",07-05-25,Freelance
+portail_A-368,Ingénieur BI,CGI,Tanger,144 000 MAD/an,"Java, Power BI, SQL, Azure, Python",18-02-25,Freelance
+portail_A-369,Ingénieur DevOps,OCP,Casablanca,,"Docker, Power BI, Angular, Kubernetes, Python",11/01/2025,Freelance
+portail_A-370,Développeur Java,Assurance,Casablanca,Selon profil,"Angular, Kubernetes",25-08-25,cdi
+portail_A-371,Développeur Java,Atos,Remote,,"Spark, Docker, Angular",17-11-24,cdi
+portail_A-372,Ingénieur BI,CGI,Rabat,21000 - 23000 DH,"Docker, Azure",27/05/2025,CDD
+portail_A-373,Full stack developer,CGI,Casablanca,168 000 MAD/an,"React, Node.js",07/04/2025,CDD
+portail_A-374,Développeur .NET,Capgemini,Casablanca,132 000 MAD/an,"Python, Kubernetes, Azure, React",02/06/2025,Freelance
+portail_A-375,Data Scientist,Capgemini,casa,25000 - 26000 DH,"Docker, Azure, SQL",26/07/2025,CDD
+portail_A-376,Développeur Java,Assurance,Tanger,18k-26k MAD,"Azure, Python, Node.js, SQL",09/10/2024,cdi
+portail_A-377,Développeur Java,Capgemini,Remote,156 000 MAD/an,"Power BI, Spark, React",30/06/2024,cdi
+portail_A-378,Ingénieur BI,OCP,Tanger,6k-10k MAD,"C#, Java, Angular, Python",19/03/2025,CDI
+portail_A-379,Data Scientist,Banque,casa,144 000 MAD/an,"Power BI, Spark, React",29-07-24,Freelance
+portail_A-380,Data Scientist,Assurance,Rabat,19000 - 23000 DH,"Java, Kubernetes, C#, Angular",2025-08-19,CDD
+portail_A-381,Développeur .NET,Atos,Rabat,,"Azure, Spark, Python",03/07/2025,CDI
+portail_A-382,Développeur Java,CGI,Rabat,Selon profil,"Java, React",28/09/2024,CDI
+portail_A-383,Développeur .NET,Capgemini,Remote,,"Power BI, Docker, Java, SQL, Spark",13-08-24,Stage
+portail_A-384,Data Scientist,Assurance,Tanger,300 000 MAD/an,"Python, Spark, Kubernetes, Java",2025-05-29,cdi
+portail_A-385,Ingénieur BI,OCP,casa,156 000 MAD/an,"Angular, Spark",2024-10-01,CDI
+portail_A-386,Développeur .NET,OCP,casa,,"Spark, SQL, Java, Python",27/08/2025,CDI
+portail_A-387,Data Scientist,CGI,Rabat,,"SQL, React, Docker",2025-08-13,Freelance
+portail_A-388,Dev React,CGI,Rabat,Selon profil,"Spark, Node.js",29-10-24,CDD
+portail_A-389,Dev React,Startup,Remote,,"Power BI, SQL, Spark",13/03/2025,CDD
+portail_A-390,Data Scientist,ONCF,Tanger,24000 - 31000 DH,"Java, Angular, Azure, Docker",29-04-25,Freelance
+portail_A-391,Développeur .NET,CGI,Rabat,,"Kubernetes, Node.js, Java, Power BI",30-11-24,Stage
+portail_A-392,Dev React,Capgemini,Casablanca,9000 - 11000 DH,"Java, C#, Azure, Power BI",17-07-24,Stage
+portail_A-393,Data Engineer,Assurance,Fès,264 000 MAD/an,"Node.js, Azure, Spark, Kubernetes",11-05-25,CDI
+portail_A-394,Dev React,Assurance,Remote,6000 - 12000 DH,"Java, Python, Power BI, Kubernetes",01/05/2025,Freelance
+portail_A-395,Ingénieur DevOps,CGI,Tanger,23k-31k MAD,"Python, SQL, Angular",18-06-24,CDD
+portail_A-396,Dev React,Capgemini,Remote,,"Azure, Python, C#, Angular",23/03/2025,cdi
+portail_A-397,Data Analyst,Assurance,Tanger,,"React, Kubernetes, SQL, Node.js, Spark",2025-07-11,Freelance
+portail_A-398,Full stack developer,ONCF,casa,,"Azure, Docker, Angular, Node.js, Spark",28-05-25,cdi
+portail_A-399,Développeur Java,OCP,Rabat,,"Azure, Spark, Power BI",23/11/2024,CDD
+portail_A-400,Ingénieur DevOps,Assurance,casa,,"Node.js, React, Java, C#",08-01-25,Stage
+portail_A-401,Full stack developer,OCP,Fès,Selon profil,"Java, C#, Python, Node.js, Docker",2024-09-05,CDI
+portail_A-402,Développeur Java,OCP,casa,,"React, Python, Docker, Kubernetes",25-05-25,Stage
+portail_A-403,Dev React,Capgemini,Rabat,24k-25k MAD,"Spark, Node.js, Kubernetes, Azure, Python",19/07/2025,CDD
+portail_A-404,Data Analyst,Assurance,Rabat,Selon profil,"Power BI, Java, React, Angular, Node.js",2024-11-09,CDD
+portail_A-405,Full stack developer,Banque,Remote,132 000 MAD/an,"Docker, Kubernetes",2025-05-27,cdi
+portail_A-406,Développeur .NET,OCP,Remote,Selon profil,"Power BI, Python, Angular, React, Java",2024-11-01,CDD
+portail_A-407,Data Engineer,Banque,Tanger,,"Power BI, Azure, C#, Angular",21-04-25,Freelance
+portail_A-408,Ingénieur BI,Capgemini,Rabat,13000 - 18000 DH,"Power BI, SQL",23-01-25,cdi
+portail_A-409,Développeur Full-Stack,ONCF,Remote,,"Node.js, React, Angular, Java, Kubernetes",28/04/2025,cdi
+portail_A-410,Développeur Full-Stack,Capgemini,casa,264 000 MAD/an,"Python, Node.js",23-04-25,cdi
+portail_A-411,Data Analyst,ONCF,Tanger,13000 - 21000 DH,"SQL, Node.js, Power BI, Kubernetes",05-03-25,CDD
+portail_A-412,Full stack developer,Startup,Tanger,,"Node.js, Java, C#",17-06-24,CDI
+portail_A-413,Développeur Full-Stack,Capgemini,Fès,7000 - 10000 DH,"C#, Spark, Kubernetes, Node.js, Docker",04-08-25,CDI
+portail_A-414,Data Scientist,Banque,Rabat,Selon profil,"SQL, Angular, C#, Docker",2025-09-30,CDI
+portail_A-415,Ingénieur BI,Assurance,Tanger,168 000 MAD/an,"Java, Node.js, Angular",2024-07-31,cdi
+portail_A-416,Data Engineer,Capgemini,casa,21k-22k MAD,"Azure, Kubernetes, C#, React",2025-01-02,CDI
+portail_A-417,Développeur Java,OCP,Remote,20k-21k MAD,"SQL, Node.js, Python, Java",02/04/2025,CDI
+portail_A-418,Développeur .NET,OCP,Remote,,"SQL, Kubernetes",10-11-24,CDI
+portail_A-419,Développeur .NET,Atos,Rabat,Selon profil,"Angular, Power BI, Azure, Node.js",15/08/2024,CDD
+portail_A-420,Développeur Full-Stack,ONCF,Casablanca,11000 - 17000 DH,"Kubernetes, Docker, SQL, Python",08/01/2025,Freelance
+portail_A-421,Développeur Java,ONCF,Tanger,,"Node.js, Power BI, Spark, SQL, React",2024-09-23,CDD
+portail_A-422,Développeur .NET,Banque,casa,276 000 MAD/an,"Node.js, Docker",2025-02-12,CDD
+portail_A-423,Data Analyst,OCP,Fès,12000 - 21000 DH,"C#, Java, Power BI, Docker, Angular",13-08-24,cdi
+portail_A-424,Ingénieur DevOps,CGI,Remote,Selon profil,"SQL, Angular, Azure, Power BI, C#",2024-10-21,cdi
+portail_A-425,Développeur Java,Startup,Rabat,,"Power BI, C#",22-05-25,CDD
+portail_A-426,Développeur .NET,ONCF,Casablanca,18k-27k MAD,"Azure, Python, Docker, Kubernetes, Spark",2024-06-22,Freelance
+portail_A-427,Data Analyst,Assurance,Remote,19000 - 20000 DH,"Azure, Node.js, Docker, React, C#",07/01/2025,CDD
+portail_A-428,Ingénieur BI,OCP,Fès,,"Node.js, React, Azure, Spark, Docker",15/06/2024,Freelance
+portail_A-429,Développeur .NET,Startup,Casablanca,228 000 MAD/an,"SQL, Angular",07/04/2025,Stage
+portail_A-430,Ingénieur BI,Assurance,Remote,23k-29k MAD,"Java, Docker, Angular, Azure",2024-11-03,CDD
+portail_A-431,Full stack developer,ONCF,Casablanca,168 000 MAD/an,"Kubernetes, Power BI, C#, Node.js, React",26-06-24,CDD
+portail_A-432,Data Engineer,Startup,Rabat,,"Power BI, React",2024-11-10,CDD
+portail_A-433,Développeur Full-Stack,Banque,casa,16000 - 22000 DH,"Spark, Kubernetes, Python, Power BI, Azure",2024-10-10,CDD
+portail_A-434,Développeur .NET,Banque,Remote,204 000 MAD/an,"Python, Kubernetes, Angular",2025-01-13,CDI
+portail_A-435,Dev React,Capgemini,Fès,14000 - 15000 DH,"Java, Node.js, Angular",2024-08-10,Stage
+portail_A-436,Full stack developer,OCP,Casablanca,120 000 MAD/an,"Python, Power BI, Angular",2024-07-20,CDI
+portail_A-437,Full stack developer,Banque,Remote,264 000 MAD/an,"Docker, Power BI, C#",22-08-24,Stage
+portail_A-438,Développeur .NET,Atos,Tanger,Selon profil,"Docker, React, Spark",2025-07-05,CDD
+portail_A-439,Dev React,Banque,Rabat,12000 - 15000 DH,"Spark, Kubernetes",2025-07-17,Stage
+portail_A-440,Ingénieur DevOps,Banque,Remote,Selon profil,"Power BI, Azure, C#, Node.js, Docker",31-10-24,cdi
+portail_A-441,Développeur Java,Atos,Casablanca,108 000 MAD/an,"Python, Docker, Power BI",2024-06-06,Stage
+portail_A-442,Data Analyst,Assurance,Casablanca,216 000 MAD/an,"Docker, Angular, Java, Python",2025-06-08,Stage
+portail_A-443,Dev React,OCP,Fès,132 000 MAD/an,"C#, Java, Power BI, Angular",2025-09-29,CDI
+portail_A-444,Développeur Full-Stack,Atos,Casablanca,9000 - 17000 DH,"Python, C#",18/07/2025,CDI
+portail_A-445,Data Scientist,Assurance,Tanger,11k-20k MAD,"Angular, Azure",2025-08-01,CDI
+portail_A-446,Full stack developer,Banque,Fès,18000 - 22000 DH,"Spark, Java",2025-08-27,cdi
+portail_A-447,Data Engineer,Atos,Fès,,"Node.js, Azure, Spark",03/11/2024,cdi
+portail_A-448,Full stack developer,Atos,Tanger,Selon profil,"Java, SQL",12/06/2025,CDD
+portail_A-449,Développeur Full-Stack,CGI,Casablanca,Selon profil,"React, Node.js, Kubernetes, Docker",2025-03-28,Stage
+portail_A-450,Ingénieur DevOps,Assurance,Fès,Selon profil,"Angular, Spark",2024-11-04,Stage
+portail_A-451,Développeur Java,Atos,casa,12k-17k MAD,"Node.js, Spark",17/10/2024,Freelance
+portail_A-452,Développeur Java,OCP,Rabat,,"React, Docker, C#",28-03-25,Freelance
+portail_A-453,Développeur Java,Startup,Remote,,"React, C#, Node.js, Angular, Azure",2025-06-20,Stage
+portail_A-454,Développeur Full-Stack,Assurance,Tanger,18k-23k MAD,"Python, Kubernetes, Power BI",26/09/2024,CDI
+portail_A-455,Dev React,CGI,Tanger,96 000 MAD/an,"Power BI, C#, Python, SQL",2024-10-23,CDI
+portail_A-456,Ingénieur DevOps,OCP,Tanger,24k-32k MAD,"Angular, Power BI, Java, Kubernetes",2024-08-07,CDI
+portail_A-457,Développeur .NET,OCP,Tanger,11k-14k MAD,"Power BI, React, SQL, Kubernetes",08-01-25,CDI
+portail_A-458,Développeur Java,Assurance,Casablanca,108 000 MAD/an,"Python, C#, Docker, Spark, Azure",06/08/2025,cdi
+portail_A-459,Développeur Java,ONCF,Casablanca,Selon profil,"Node.js, Java",2024-12-26,Stage
+portail_A-460,Ingénieur DevOps,Startup,Remote,Selon profil,"Node.js, Angular, Spark, React, Azure",21-07-24,cdi
+portail_A-461,Ingénieur DevOps,Capgemini,Remote,192 000 MAD/an,"React, Azure, C#",2025-03-16,Stage
+portail_A-462,Full stack developer,CGI,Remote,15000 - 17000 DH,"Power BI, Docker, React, Node.js, Java",20/08/2024,Freelance
+portail_A-463,Développeur .NET,CGI,Fès,108 000 MAD/an,"Kubernetes, Azure, Docker, Angular",07-12-24,CDI
+portail_A-464,Data Engineer,Banque,casa,25000 - 31000 DH,"SQL, Spark, Node.js, C#",23/10/2024,Stage
+portail_A-465,Développeur Java,Capgemini,Remote,Selon profil,"Angular, Spark, SQL",08/12/2024,CDD
+portail_A-466,Full stack developer,Assurance,Tanger,7000 - 11000 DH,"Node.js, Kubernetes, Java",23-07-25,CDI
+portail_A-467,Développeur Java,OCP,Rabat,12k-19k MAD,"Spark, React, SQL, Java",2024-12-28,Stage
+portail_A-468,Ingénieur BI,CGI,casa,228 000 MAD/an,"Kubernetes, Node.js, SQL, Python",03/09/2025,CDI
+portail_A-469,Data Scientist,CGI,Casablanca,,"C#, Azure",27-06-25,CDI
+portail_A-470,Data Analyst,ONCF,Tanger,Selon profil,"Java, SQL, C#",26/08/2024,cdi
+portail_A-471,Développeur Full-Stack,CGI,Tanger,,"Angular, Spark, Java, React",09-09-24,cdi
+portail_A-472,Data Analyst,Startup,Tanger,276 000 MAD/an,"Node.js, Angular, Azure",03-09-25,cdi
+portail_A-473,Dev React,Capgemini,Tanger,,"Power BI, Azure, SQL",11/06/2024,cdi
+portail_A-474,Dev React,OCP,Rabat,19000 - 25000 DH,"Kubernetes, React",29-03-25,CDD
+portail_A-475,Ingénieur DevOps,Assurance,casa,,"Docker, React, Python, Angular, Java",19/08/2024,cdi
+portail_A-476,Ingénieur BI,OCP,casa,Selon profil,"Node.js, Java, SQL",01-08-24,Stage
+portail_A-477,Full stack developer,ONCF,Fès,,"Spark, Node.js, Java, Kubernetes, Angular",30/06/2024,CDI
+portail_A-478,Développeur Java,CGI,Casablanca,,"Angular, Docker, Power BI",2024-12-17,CDD
+portail_A-479,Data Scientist,OCP,Tanger,7k-9k MAD,"Spark, Kubernetes, Node.js",15-11-24,Freelance
+portail_A-480,Ingénieur DevOps,Startup,Remote,10000 - 11000 DH,"Azure, Python",09-01-25,Freelance
+portail_A-481,Ingénieur BI,OCP,Fès,12000 - 15000 DH,"Java, SQL",2024-09-17,Stage
+portail_A-482,Dev React,Assurance,Fès,,"Java, React, SQL, Power BI",27-06-24,Stage
+portail_A-483,Développeur Java,OCP,Rabat,84 000 MAD/an,"Angular, React",17-01-25,CDD
+portail_A-484,Ingénieur DevOps,Atos,Rabat,8k-18k MAD,"Docker, Power BI",2025-08-23,CDI
+portail_A-485,Data Scientist,Banque,casa,264 000 MAD/an,"C#, Node.js",07/03/2025,Freelance
+portail_A-486,Dev React,OCP,Fès,216 000 MAD/an,"C#, Java, Azure, Angular",2025-04-15,CDI
+portail_A-487,Développeur .NET,Startup,Tanger,18k-25k MAD,"Node.js, Power BI",28/03/2025,CDD
+portail_A-488,Data Scientist,CGI,Fès,6000 - 9000 DH,"Python, Azure, SQL, C#, Angular",08/09/2025,Freelance
+portail_A-489,Dev React,OCP,casa,168 000 MAD/an,"SQL, Power BI, Docker",2025-05-12,cdi
+portail_A-490,Data Scientist,ONCF,Tanger,12000 - 16000 DH,"Java, Angular, Azure, Spark",05/01/2025,Stage
+portail_A-491,Développeur Full-Stack,Startup,Fès,72 000 MAD/an,"React, SQL, Docker, Node.js",15/02/2025,CDD
+portail_A-492,Data Analyst,Atos,Fès,11k-13k MAD,"Kubernetes, SQL, Docker, Spark",19-11-24,CDI
+portail_A-493,Ingénieur DevOps,Atos,Casablanca,216 000 MAD/an,"Java, Spark, Kubernetes, C#, Azure",2025-09-20,Stage
+portail_A-494,Dev React,CGI,Remote,15000 - 23000 DH,"React, Java",2024-09-06,Freelance
+portail_A-495,Développeur Full-Stack,Startup,Rabat,21000 - 31000 DH,"React, Java, Azure, C#, Spark",04-01-25,Stage
+portail_A-496,Ingénieur BI,Capgemini,Remote,17k-25k MAD,"Kubernetes, Docker, Java",2024-07-05,Stage
+portail_A-497,Développeur Full-Stack,Assurance,Casablanca,17000 - 25000 DH,"Python, SQL, Docker, Java",2025-06-07,Freelance
+portail_A-498,Data Engineer,Atos,Fès,168 000 MAD/an,"SQL, Angular, Spark, Java, C#",2025-05-25,CDI
+portail_A-499,Développeur .NET,ONCF,casa,Selon profil,"Angular, Python, Azure, Docker",15-11-24,Freelance
+portail_A-500,Dev React,OCP,Tanger,108 000 MAD/an,"Angular, Docker, Python",22/07/2025,Stage
+portail_A-501,Data Analyst,Banque,Casablanca,15000 - 19000 DH,"Python, Docker",11/09/2025,CDI
+portail_A-502,Dev React,Startup,Tanger,13k-15k MAD,"C#, Azure, Angular, React",2024-06-24,CDI
+portail_A-503,Développeur .NET,Capgemini,Tanger,17000 - 22000 DH,"React, Power BI, Azure, Spark",2025-09-11,CDD
+portail_A-504,Dev React,Atos,Fès,15k-19k MAD,"Java, Azure, Power BI, Kubernetes",2024-06-19,Stage
+portail_A-505,Dev React,OCP,casa,72 000 MAD/an,"Kubernetes, Java",2024-07-31,CDD
+portail_A-506,Développeur Full-Stack,Atos,Tanger,Selon profil,"Azure, C#, Power BI, Python",10-06-25,CDI
+portail_A-507,Développeur Java,Startup,Fès,25k-26k MAD,"Java, SQL, Angular, Spark, React",2025-01-21,CDI
+portail_A-508,Data Scientist,Capgemini,Fès,22000 - 27000 DH,"SQL, Java, Node.js, C#",20-02-25,CDI
+portail_A-509,Full stack developer,Startup,Rabat,24k-29k MAD,"React, Spark, Docker",08/03/2025,CDI
+portail_A-510,Ingénieur DevOps,Banque,Casablanca,10000 - 17000 DH,"Node.js, C#",27-11-24,Freelance
+portail_A-511,Full stack developer,Assurance,Fès,15000 - 19000 DH,"Node.js, Spark",22-11-24,CDD
+portail_A-512,Ingénieur DevOps,Capgemini,casa,Selon profil,"Angular, C#, Azure, Kubernetes, Java",2024-11-20,cdi
+portail_A-513,Data Analyst,Atos,Remote,,"Kubernetes, Docker, C#, Python, SQL",03-05-25,Stage
+portail_A-514,Full stack developer,CGI,Fès,Selon profil,"C#, Node.js, Kubernetes, Spark, Java",26-07-24,CDD
+portail_A-515,Data Scientist,OCP,Tanger,16k-25k MAD,"Angular, Node.js, Java",26-12-24,CDI
+portail_A-516,Dev React,Assurance,Casablanca,7000 - 17000 DH,"React, Node.js, SQL",31/10/2024,Stage
+portail_A-517,Dev React,Assurance,Fès,,"Node.js, React, Azure, Power BI, Docker",2024-08-17,cdi
+portail_A-518,Dev React,ONCF,Fès,Selon profil,"Angular, Docker, Spark, React, SQL",2025-07-18,Freelance
+portail_A-519,Full stack developer,Assurance,Remote,21000 - 22000 DH,"Azure, Node.js, Java",02-03-25,CDD
+portail_A-520,Dev React,Banque,Remote,,"Spark, Python",27/02/2025,CDI
+portail_A-521,Data Analyst,Startup,Casablanca,84 000 MAD/an,"Python, Spark, Kubernetes, Docker",09-03-25,Stage
+portail_A-522,Développeur .NET,CGI,Casablanca,Selon profil,"Python, Java, Power BI, Spark",24/08/2025,CDD
+portail_A-523,Développeur Java,Capgemini,Casablanca,23000 - 24000 DH,"Power BI, Node.js, Spark, C#, React",11-08-24,CDI
+portail_A-524,Data Engineer,Atos,Tanger,6k-15k MAD,"Node.js, Docker, Spark",2025-07-18,CDD
+portail_A-525,Full stack developer,ONCF,casa,13000 - 17000 DH,"SQL, Python, C#",25-03-25,cdi
+portail_A-526,Ingénieur BI,Assurance,Fès,204 000 MAD/an,"Spark, Node.js",04/12/2024,CDD
+portail_A-527,Dev React,Atos,Tanger,300 000 MAD/an,"Azure, Java, Spark",17-01-25,CDD
+portail_A-528,Développeur .NET,ONCF,Casablanca,,"Azure, Angular, Kubernetes",01-08-24,cdi
+portail_A-529,Ingénieur BI,CGI,Tanger,Selon profil,"React, Spark, Java, Angular",07/10/2024,CDD
+portail_A-530,Développeur Full-Stack,Atos,Fès,25000 - 33000 DH,"Node.js, Docker",2025-08-20,CDI

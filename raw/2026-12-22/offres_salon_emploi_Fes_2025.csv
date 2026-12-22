@@ -1,0 +1,612 @@
+ref,intitule,entreprise,ville,salaire,competences,date_publication,contrat
+salon_emploi_Fes_2025-0,Dev React,OCP,Casablanca,156 000 MAD/an,"Docker, Java, Angular",2025-02-23,Freelance
+salon_emploi_Fes_2025-1,Full stack developer,OCP,casa,228 000 MAD/an,"Java, Docker",02-09-25,cdi
+salon_emploi_Fes_2025-2,Data Analyst,Banque,Tanger,192 000 MAD/an,"C#, Java",19/11/2024,CDD
+salon_emploi_Fes_2025-3,Ingénieur DevOps,ONCF,Remote,8000 - 17000 DH,"SQL, Kubernetes",14-09-24,Freelance
+salon_emploi_Fes_2025-4,Full stack developer,Startup,Casablanca,132 000 MAD/an,"Python, Azure, Node.js, Power BI, Angular",2024-06-03,Freelance
+salon_emploi_Fes_2025-5,Développeur Full-Stack,Assurance,Remote,,"Angular, Docker, C#",22-11-24,cdi
+salon_emploi_Fes_2025-6,Data Scientist,CGI,Rabat,24000 - 33000 DH,"C#, Java, React, Spark, Node.js",18-12-24,CDI
+salon_emploi_Fes_2025-7,Ingénieur DevOps,Atos,Rabat,8k-17k MAD,"Python, React, Node.js",15/09/2024,CDD
+salon_emploi_Fes_2025-8,Ingénieur DevOps,CGI,Casablanca,Selon profil,"Kubernetes, Power BI",25/07/2025,Freelance
+salon_emploi_Fes_2025-9,Ingénieur DevOps,Startup,Casablanca,Selon profil,"Power BI, Java",2025-09-04,CDI
+salon_emploi_Fes_2025-10,Data Analyst,ONCF,Tanger,,"Kubernetes, Docker, Java, SQL",14-08-24,CDD
+salon_emploi_Fes_2025-11,Full stack developer,Atos,casa,21000 - 26000 DH,"Power BI, Spark, React, Node.js, Docker",2025-09-28,CDI
+salon_emploi_Fes_2025-12,Développeur Java,Startup,Remote,120 000 MAD/an,"Azure, React, Kubernetes, Java, C#",09/11/2024,cdi
+salon_emploi_Fes_2025-13,Ingénieur BI,Startup,Remote,Selon profil,"Power BI, Java, SQL, C#",09/07/2025,Freelance
+salon_emploi_Fes_2025-14,Full stack developer,OCP,Casablanca,228 000 MAD/an,"Spark, SQL, Angular, Java",11/02/2025,CDI
+salon_emploi_Fes_2025-15,Ingénieur BI,Startup,Fès,120 000 MAD/an,"React, Python, SQL, Spark, Kubernetes",20-08-24,CDI
+salon_emploi_Fes_2025-16,Développeur Full-Stack,Banque,Remote,,"React, Spark",03-08-25,CDI
+salon_emploi_Fes_2025-17,Data Analyst,CGI,Casablanca,300 000 MAD/an,"React, Python, Power BI, Java, SQL",27-03-25,CDI
+salon_emploi_Fes_2025-18,Ingénieur BI,OCP,Casablanca,12k-21k MAD,"Power BI, Node.js, Spark, C#, React",14/08/2025,Freelance
+salon_emploi_Fes_2025-19,Data Scientist,Startup,Remote,,"React, Kubernetes, Azure, Spark, SQL",06-07-25,cdi
+salon_emploi_Fes_2025-20,Full stack developer,Atos,Tanger,24k-34k MAD,"C#, Node.js",16/01/2025,Stage
+salon_emploi_Fes_2025-21,Data Analyst,Atos,casa,14k-18k MAD,"Node.js, Java, SQL, Spark",13/03/2025,cdi
+salon_emploi_Fes_2025-22,Ingénieur DevOps,Assurance,Fès,204 000 MAD/an,"React, Java, C#, SQL",2025-03-01,cdi
+salon_emploi_Fes_2025-23,Data Engineer,CGI,casa,11k-13k MAD,"Python, SQL, Node.js, Power BI",2025-07-05,CDD
+salon_emploi_Fes_2025-24,Data Analyst,Capgemini,Tanger,8000 - 16000 DH,"Java, SQL, Docker, Spark",11/04/2025,Freelance
+salon_emploi_Fes_2025-25,Data Scientist,CGI,Remote,11k-17k MAD,"Python, React, Kubernetes, C#",10/09/2025,cdi
+salon_emploi_Fes_2025-26,Data Engineer,Banque,Casablanca,8000 - 9000 DH,"Java, Azure",20/07/2024,CDI
+salon_emploi_Fes_2025-27,Dev React,ONCF,Fès,Selon profil,"SQL, Python",12-04-25,Stage
+salon_emploi_Fes_2025-28,Développeur Full-Stack,Banque,Tanger,25000 - 27000 DH,"Python, SQL, Angular, Spark, Azure",29-08-25,CDD
+salon_emploi_Fes_2025-29,Développeur Java,Assurance,Rabat,144 000 MAD/an,"Kubernetes, Angular, Node.js, Power BI, Python",22/08/2024,CDD
+salon_emploi_Fes_2025-30,Ingénieur DevOps,Assurance,casa,,"Spark, Power BI, C#, Java",10-11-24,CDI
+salon_emploi_Fes_2025-31,Développeur .NET,OCP,Fès,192 000 MAD/an,"SQL, Python, Java",06-05-25,Stage
+salon_emploi_Fes_2025-32,Full stack developer,CGI,Fès,25k-28k MAD,"SQL, Power BI",09/09/2025,cdi
+salon_emploi_Fes_2025-33,Full stack developer,CGI,Casablanca,192 000 MAD/an,"C#, React, Azure, Docker, SQL",2025-04-02,CDI
+salon_emploi_Fes_2025-34,Ingénieur BI,Startup,Rabat,Selon profil,"React, Kubernetes, Python",13/08/2025,Freelance
+salon_emploi_Fes_2025-35,Ingénieur BI,ONCF,Remote,21000 - 23000 DH,"Docker, SQL",15-09-25,Freelance
+salon_emploi_Fes_2025-36,Ingénieur DevOps,ONCF,Casablanca,132 000 MAD/an,"C#, Azure, Node.js, Angular",23/06/2025,CDI
+salon_emploi_Fes_2025-37,Full stack developer,Banque,Fès,,"React, Spark, Java",2024-11-18,CDD
+salon_emploi_Fes_2025-38,Data Scientist,Capgemini,Fès,,"React, Docker, Spark",2025-01-17,cdi
+salon_emploi_Fes_2025-39,Ingénieur BI,Capgemini,Tanger,15k-25k MAD,"Docker, React",2025-05-12,Stage
+salon_emploi_Fes_2025-40,Data Analyst,Capgemini,casa,,"SQL, Java",01/03/2025,cdi
+salon_emploi_Fes_2025-41,Développeur .NET,Capgemini,Rabat,Selon profil,"React, Java, Docker",2024-08-16,CDD
+salon_emploi_Fes_2025-42,Data Engineer,Capgemini,Casablanca,19k-23k MAD,"SQL, Azure, Java, React, Kubernetes",2024-09-04,CDI
+salon_emploi_Fes_2025-43,Ingénieur BI,OCP,Remote,22000 - 28000 DH,"Angular, Docker, Kubernetes, Spark, SQL",2024-08-01,Freelance
+salon_emploi_Fes_2025-44,Full stack developer,Capgemini,Rabat,,"Python, SQL, C#, Docker, Power BI",2024-12-06,cdi
+salon_emploi_Fes_2025-45,Ingénieur BI,Startup,Rabat,12k-14k MAD,"Spark, Kubernetes",31/03/2025,CDD
+salon_emploi_Fes_2025-46,Data Scientist,Startup,Casablanca,216 000 MAD/an,"Spark, Java",12/03/2025,CDI
+salon_emploi_Fes_2025-47,Full stack developer,Capgemini,Remote,Selon profil,"SQL, Kubernetes, Spark, Node.js",2024-06-06,Stage
+salon_emploi_Fes_2025-48,Développeur .NET,CGI,casa,9k-16k MAD,"Power BI, Java, React, C#, SQL",18/03/2025,cdi
+salon_emploi_Fes_2025-49,Ingénieur DevOps,OCP,Casablanca,6k-16k MAD,"Power BI, C#, Python, Angular, Java",31-08-24,cdi
+salon_emploi_Fes_2025-50,Dev React,Assurance,Tanger,,"Spark, React, SQL",04/03/2025,CDI
+salon_emploi_Fes_2025-51,Full stack developer,CGI,Remote,11000 - 12000 DH,"Kubernetes, SQL, Java, Power BI, Python",2024-10-29,CDI
+salon_emploi_Fes_2025-52,Data Analyst,Assurance,Fès,12k-13k MAD,"Java, Python",03-04-25,CDI
+salon_emploi_Fes_2025-53,Data Engineer,OCP,Tanger,,"C#, Spark, Python, Docker",2025-01-29,cdi
+salon_emploi_Fes_2025-54,Data Engineer,Banque,Tanger,6k-16k MAD,"Python, React",27/05/2025,CDI
+salon_emploi_Fes_2025-55,Ingénieur BI,Atos,Casablanca,,"C#, Angular",17/08/2024,Stage
+salon_emploi_Fes_2025-56,Ingénieur BI,Capgemini,Casablanca,,"Kubernetes, React",29/07/2024,cdi
+salon_emploi_Fes_2025-57,Développeur Java,ONCF,Casablanca,,"Node.js, Java, Kubernetes, Azure",05/02/2025,CDD
+salon_emploi_Fes_2025-58,Développeur Java,Banque,Remote,,"Java, Python, Spark, SQL, Kubernetes",28/11/2024,Stage
+salon_emploi_Fes_2025-59,Développeur Java,OCP,Tanger,180 000 MAD/an,"Python, Spark, Angular, Docker, React",10-06-24,Stage
+salon_emploi_Fes_2025-60,Ingénieur DevOps,Capgemini,Remote,300 000 MAD/an,"C#, SQL, Node.js",2025-07-14,Freelance
+salon_emploi_Fes_2025-61,Data Engineer,Capgemini,Remote,17000 - 19000 DH,"SQL, Power BI",28/07/2025,CDD
+salon_emploi_Fes_2025-62,Ingénieur DevOps,CGI,Fès,Selon profil,"Node.js, Angular, React, Java, Kubernetes",14/11/2024,Stage
+salon_emploi_Fes_2025-63,Développeur Java,Startup,Fès,,"Azure, Power BI, Java, React, SQL",23-08-25,CDD
+salon_emploi_Fes_2025-64,Data Analyst,Startup,Fès,Selon profil,"C#, SQL",2024-10-15,CDD
+salon_emploi_Fes_2025-65,Développeur .NET,ONCF,Fès,,"SQL, Docker, Spark, React, C#",19-06-24,cdi
+salon_emploi_Fes_2025-66,Développeur Java,CGI,Fès,Selon profil,"Azure, Angular, Docker, Node.js",11/08/2025,Stage
+salon_emploi_Fes_2025-67,Développeur .NET,Assurance,Remote,,"Node.js, React, Power BI",2024-07-26,Stage
+salon_emploi_Fes_2025-68,Data Analyst,Capgemini,casa,,"Power BI, SQL, Spark",25/07/2025,CDI
+salon_emploi_Fes_2025-69,Développeur Full-Stack,OCP,Rabat,Selon profil,"Python, Azure, React, SQL, Kubernetes",18-07-25,Stage
+salon_emploi_Fes_2025-70,Dev React,Assurance,Remote,Selon profil,"Python, C#, Java, SQL",2024-08-07,Stage
+salon_emploi_Fes_2025-71,Data Analyst,Atos,Rabat,9k-10k MAD,"Java, Angular, Kubernetes, Power BI",22-07-24,cdi
+salon_emploi_Fes_2025-72,Développeur .NET,OCP,Remote,108 000 MAD/an,"Angular, Java, Power BI, SQL, Spark",18/01/2025,CDD
+salon_emploi_Fes_2025-73,Data Scientist,CGI,casa,18k-27k MAD,"Azure, Angular",17-02-25,CDI
+salon_emploi_Fes_2025-74,Développeur .NET,Capgemini,Fès,144 000 MAD/an,"Node.js, Docker, Python, Power BI",17/07/2025,Stage
+salon_emploi_Fes_2025-75,Full stack developer,Banque,Rabat,18000 - 26000 DH,"Azure, Node.js, Power BI, C#",25/09/2024,CDD
+salon_emploi_Fes_2025-76,Ingénieur BI,CGI,Remote,,"SQL, React, Python",16-02-25,CDD
+salon_emploi_Fes_2025-77,Full stack developer,Atos,Rabat,216 000 MAD/an,"Docker, Node.js, Kubernetes",10-12-24,Freelance
+salon_emploi_Fes_2025-78,Dev React,Capgemini,Rabat,19k-21k MAD,"Angular, React, Docker",2025-05-26,CDD
+salon_emploi_Fes_2025-79,Data Engineer,OCP,Remote,300 000 MAD/an,"Python, Kubernetes, Power BI",30-12-24,Stage
+salon_emploi_Fes_2025-80,Ingénieur BI,Atos,Remote,19000 - 20000 DH,"Spark, Node.js, Power BI, SQL, Docker",17/07/2024,cdi
+salon_emploi_Fes_2025-81,Data Engineer,Capgemini,Tanger,6k-11k MAD,"Spark, SQL, Kubernetes, Node.js",08/11/2024,Stage
+salon_emploi_Fes_2025-82,Data Engineer,ONCF,Casablanca,Selon profil,"Spark, Kubernetes, React, Angular, SQL",28/09/2024,Stage
+salon_emploi_Fes_2025-83,Développeur Full-Stack,Capgemini,Casablanca,20000 - 24000 DH,"Spark, Power BI",2024-10-21,cdi
+salon_emploi_Fes_2025-84,Ingénieur BI,Banque,Remote,Selon profil,"Spark, Node.js, Python",11-05-25,Freelance
+salon_emploi_Fes_2025-85,Data Scientist,Assurance,Remote,,"Power BI, Spark, Kubernetes",17/12/2024,CDD
+salon_emploi_Fes_2025-86,Développeur Java,Assurance,Remote,Selon profil,"Python, React",2025-08-31,Stage
+salon_emploi_Fes_2025-87,Dev React,ONCF,Remote,,"Azure, C#, Docker, Node.js, Kubernetes",2025-07-26,cdi
+salon_emploi_Fes_2025-88,Data Analyst,CGI,Rabat,,"Azure, C#, Spark, Angular, SQL",2024-08-18,CDD
+salon_emploi_Fes_2025-89,Développeur Full-Stack,Atos,casa,,"Kubernetes, Java",25/12/2024,cdi
+salon_emploi_Fes_2025-90,Développeur .NET,CGI,Fès,Selon profil,"C#, Kubernetes, React",2024-06-01,Freelance
+salon_emploi_Fes_2025-91,Data Analyst,Capgemini,Remote,21k-28k MAD,"Java, C#",2025-06-28,Stage
+salon_emploi_Fes_2025-92,Développeur Java,CGI,casa,Selon profil,"Node.js, Kubernetes, Python",2024-10-20,Freelance
+salon_emploi_Fes_2025-93,Ingénieur DevOps,Capgemini,Fès,,"Docker, Node.js, Java, Spark, SQL",2025-08-27,Stage
+salon_emploi_Fes_2025-94,Développeur Full-Stack,Capgemini,Rabat,Selon profil,"Angular, Python, Spark, C#, Kubernetes",21/06/2025,CDD
+salon_emploi_Fes_2025-95,Développeur Java,Atos,Casablanca,,"Spark, React, Java, Kubernetes, SQL",09/12/2024,Freelance
+salon_emploi_Fes_2025-96,Développeur .NET,Capgemini,Remote,,"Spark, Docker, React, Azure, C#",30-11-24,Stage
+salon_emploi_Fes_2025-97,Data Scientist,Banque,Rabat,Selon profil,"SQL, Azure, Angular, Java",28-11-24,Freelance
+salon_emploi_Fes_2025-98,Développeur Java,Capgemini,Casablanca,6k-14k MAD,"Node.js, Python, Kubernetes",2025-01-18,cdi
+salon_emploi_Fes_2025-99,Dev React,Capgemini,Casablanca,,"Power BI, Kubernetes, React, Spark, Azure",2025-02-11,CDI
+salon_emploi_Fes_2025-100,Dev React,ONCF,Tanger,Selon profil,"Kubernetes, Azure, Spark, Python",2025-06-12,Freelance
+salon_emploi_Fes_2025-101,Développeur Java,ONCF,Remote,,"Power BI, Kubernetes, SQL, C#",2024-10-17,CDD
+salon_emploi_Fes_2025-102,Ingénieur DevOps,Assurance,Fès,Selon profil,"SQL, Spark, Python, Node.js, C#",15/03/2025,cdi
+salon_emploi_Fes_2025-103,Ingénieur BI,CGI,Remote,7k-14k MAD,"Java, Azure, Kubernetes, Spark, Docker",2025-01-25,Freelance
+salon_emploi_Fes_2025-104,Ingénieur DevOps,Atos,Fès,96 000 MAD/an,"Azure, Java, SQL",23/08/2024,Freelance
+salon_emploi_Fes_2025-105,Dev React,Assurance,casa,,"Python, Power BI, Kubernetes",2024-08-23,CDD
+salon_emploi_Fes_2025-106,Data Analyst,Assurance,Rabat,12000 - 21000 DH,"React, Python",19/06/2024,Freelance
+salon_emploi_Fes_2025-107,Ingénieur DevOps,Capgemini,Tanger,,"Python, Node.js, Power BI, SQL, Angular",13-11-24,CDI
+salon_emploi_Fes_2025-108,Ingénieur DevOps,Banque,Fès,228 000 MAD/an,"Docker, Spark, Java",15/07/2025,CDI
+salon_emploi_Fes_2025-109,Développeur Java,OCP,casa,Selon profil,"C#, Kubernetes, Node.js, Docker, Java",27-09-25,Freelance
+salon_emploi_Fes_2025-110,Développeur Java,OCP,Fès,10k-20k MAD,"Node.js, Docker, React",2024-09-13,Freelance
+salon_emploi_Fes_2025-111,Dev React,OCP,Casablanca,Selon profil,"Spark, SQL",2025-05-15,Freelance
+salon_emploi_Fes_2025-112,Dev React,Assurance,Casablanca,204 000 MAD/an,"Node.js, Docker, Kubernetes, Spark",16/05/2025,cdi
+salon_emploi_Fes_2025-113,Développeur .NET,Banque,Fès,23k-30k MAD,"Node.js, SQL, Python, React",2025-05-23,CDD
+salon_emploi_Fes_2025-114,Ingénieur DevOps,ONCF,Remote,,"React, Azure, Spark, Python",2024-08-21,cdi
+salon_emploi_Fes_2025-115,Ingénieur DevOps,CGI,Fès,25k-29k MAD,"C#, Power BI, SQL, Node.js, Java",2025-08-29,Freelance
+salon_emploi_Fes_2025-116,Ingénieur BI,Atos,Fès,,"Python, Kubernetes",2025-06-04,Freelance
+salon_emploi_Fes_2025-117,Développeur Java,Assurance,Fès,,"Java, Docker, Python, Power BI, Kubernetes",2024-07-11,Freelance
+salon_emploi_Fes_2025-118,Full stack developer,Capgemini,Rabat,,"Azure, Python, Node.js",08-06-25,cdi
+salon_emploi_Fes_2025-119,Data Engineer,Assurance,casa,Selon profil,"Spark, Angular, Python, Power BI",29/08/2025,cdi
+salon_emploi_Fes_2025-120,Data Analyst,Capgemini,Casablanca,14k-17k MAD,"Docker, C#, Java",22/09/2024,cdi
+salon_emploi_Fes_2025-121,Full stack developer,ONCF,Fès,13000 - 23000 DH,"C#, Docker, Power BI, Python, SQL",28-01-25,Freelance
+salon_emploi_Fes_2025-122,Développeur Java,ONCF,Casablanca,8k-15k MAD,"C#, Angular, Node.js, Python",2025-09-06,Freelance
+salon_emploi_Fes_2025-123,Développeur Full-Stack,Startup,Rabat,72 000 MAD/an,"Node.js, React, Python",18-07-24,Freelance
+salon_emploi_Fes_2025-124,Dev React,CGI,Fès,,"C#, Docker, Node.js, React",20/09/2024,CDD
+salon_emploi_Fes_2025-125,Dev React,Assurance,Rabat,228 000 MAD/an,"Java, Power BI, Kubernetes",31-05-25,CDD
+salon_emploi_Fes_2025-126,Développeur .NET,Startup,Fès,15000 - 24000 DH,"Node.js, Spark, Docker, C#, Java",2025-03-13,Stage
+salon_emploi_Fes_2025-127,Ingénieur BI,Banque,Casablanca,,"React, Spark, Power BI, Azure, Angular",19/11/2024,CDI
+salon_emploi_Fes_2025-128,Ingénieur DevOps,Startup,Fès,21k-27k MAD,"Spark, Java, Angular",25-07-24,cdi
+salon_emploi_Fes_2025-129,Développeur Java,OCP,Tanger,8k-18k MAD,"Spark, Power BI, Docker, SQL, Java",2024-10-17,cdi
+salon_emploi_Fes_2025-130,Développeur .NET,Banque,Fès,Selon profil,"Angular, Azure",05/08/2024,CDI
+salon_emploi_Fes_2025-131,Développeur .NET,Capgemini,Remote,12000 - 16000 DH,"Azure, SQL, Spark, Python, C#",2024-09-14,CDI
+salon_emploi_Fes_2025-132,Data Scientist,Capgemini,Remote,168 000 MAD/an,"Java, SQL, Spark, Node.js, Power BI",08-10-24,Stage
+salon_emploi_Fes_2025-133,Data Scientist,Assurance,Casablanca,216 000 MAD/an,"Spark, Node.js, C#, React, SQL",2024-11-15,CDI
+salon_emploi_Fes_2025-134,Data Analyst,Assurance,Rabat,12000 - 15000 DH,"C#, Spark",02-08-25,Stage
+salon_emploi_Fes_2025-135,Full stack developer,Capgemini,Tanger,22000 - 27000 DH,"Kubernetes, Spark, Azure",27-10-24,CDI
+salon_emploi_Fes_2025-136,Data Scientist,Atos,Fès,14k-21k MAD,"Python, SQL, C#",08/08/2025,Freelance
+salon_emploi_Fes_2025-137,Ingénieur BI,Capgemini,Fès,,"C#, Spark, SQL, Azure",2024-11-13,cdi
+salon_emploi_Fes_2025-138,Dev React,ONCF,Fès,,"Kubernetes, Spark, Docker, Node.js",04-08-25,CDI
+salon_emploi_Fes_2025-139,Ingénieur BI,Atos,Casablanca,144 000 MAD/an,"Python, Spark, Power BI",19/09/2025,CDD
+salon_emploi_Fes_2025-140,Data Analyst,ONCF,Rabat,6000 - 14000 DH,"Spark, Java, Power BI, C#, React",19/09/2024,CDI
+salon_emploi_Fes_2025-141,Full stack developer,Atos,Remote,,"Java, Power BI, Node.js, Python, Spark",25/12/2024,Stage
+salon_emploi_Fes_2025-142,Data Analyst,CGI,Fès,13k-21k MAD,"Python, Power BI, C#",26-08-25,cdi
+salon_emploi_Fes_2025-143,Data Scientist,Atos,Tanger,240 000 MAD/an,"Kubernetes, Angular, Spark, Python, Power BI",2024-08-23,CDI
+salon_emploi_Fes_2025-144,Ingénieur BI,Banque,casa,,"Angular, Node.js",19-11-24,Freelance
+salon_emploi_Fes_2025-145,Ingénieur DevOps,ONCF,Remote,16000 - 17000 DH,"Angular, Python, Java",2024-11-12,CDI
+salon_emploi_Fes_2025-146,Dev React,Capgemini,Remote,15000 - 19000 DH,"SQL, C#, React, Python, Kubernetes",21/09/2025,Stage
+salon_emploi_Fes_2025-147,Data Analyst,Startup,Fès,18000 - 22000 DH,"Angular, React, Python, SQL, C#",31/03/2025,CDI
+salon_emploi_Fes_2025-148,Data Analyst,Startup,Rabat,,"SQL, Azure, Node.js, Docker, React",2025-03-23,CDI
+salon_emploi_Fes_2025-149,Dev React,Capgemini,Rabat,Selon profil,"Azure, Python",07-06-24,CDI
+salon_emploi_Fes_2025-150,Dev React,Atos,Casablanca,252 000 MAD/an,"C#, Azure, Docker",28-09-24,Stage
+salon_emploi_Fes_2025-151,Data Engineer,CGI,Casablanca,15000 - 16000 DH,"Kubernetes, Angular, Java, C#, Azure",2025-02-10,Stage
+salon_emploi_Fes_2025-152,Ingénieur DevOps,Atos,Casablanca,,"SQL, Kubernetes",20/04/2025,cdi
+salon_emploi_Fes_2025-153,Développeur Java,Assurance,Tanger,15k-22k MAD,"Java, Node.js, Kubernetes",2024-10-01,CDI
+salon_emploi_Fes_2025-154,Full stack developer,Banque,Rabat,72 000 MAD/an,"Kubernetes, React, Python, Docker",2025-01-19,cdi
+salon_emploi_Fes_2025-155,Data Scientist,ONCF,Rabat,,"C#, Kubernetes, SQL, Angular, Azure",15/06/2025,cdi
+salon_emploi_Fes_2025-156,Développeur Java,Atos,Tanger,Selon profil,"Spark, SQL",2025-07-07,Freelance
+salon_emploi_Fes_2025-157,Data Analyst,Atos,Tanger,7k-15k MAD,"Spark, Azure, Angular, Kubernetes, Java",02-11-24,cdi
+salon_emploi_Fes_2025-158,Dev React,OCP,Remote,Selon profil,"React, Angular, Java, C#",09-08-24,CDI
+salon_emploi_Fes_2025-159,Dev React,OCP,Rabat,6000 - 10000 DH,"Kubernetes, SQL, Power BI, Angular",2025-09-15,CDI
+salon_emploi_Fes_2025-160,Full stack developer,Atos,Casablanca,,"Azure, Kubernetes, Docker",08-08-24,CDI
+salon_emploi_Fes_2025-161,Data Analyst,Banque,Rabat,14000 - 22000 DH,"SQL, Angular, Java",2025-08-17,CDD
+salon_emploi_Fes_2025-162,Développeur Full-Stack,Assurance,Tanger,10k-13k MAD,"SQL, Power BI, Docker, Java",12-04-25,Stage
+salon_emploi_Fes_2025-163,Full stack developer,Startup,Remote,Selon profil,"C#, Power BI, Node.js, Python",26-10-24,CDD
+salon_emploi_Fes_2025-164,Développeur .NET,Atos,Remote,Selon profil,"Spark, Azure, Python, Angular, Node.js",24/06/2025,CDD
+salon_emploi_Fes_2025-165,Dev React,Assurance,Casablanca,Selon profil,"React, Angular",2025-06-29,Freelance
+salon_emploi_Fes_2025-166,Développeur .NET,Capgemini,Remote,24k-28k MAD,"Spark, Azure",14-03-25,CDI
+salon_emploi_Fes_2025-167,Data Analyst,Banque,Rabat,,"Kubernetes, Angular, SQL, Power BI, Python",25/08/2025,cdi
+salon_emploi_Fes_2025-168,Data Analyst,CGI,casa,14000 - 20000 DH,"Docker, Node.js, Python",2025-07-09,cdi
+salon_emploi_Fes_2025-169,Data Analyst,ONCF,Casablanca,7k-10k MAD,"Power BI, Node.js, Python, Angular",30/04/2025,cdi
+salon_emploi_Fes_2025-170,Développeur Java,CGI,casa,216 000 MAD/an,"React, Azure, Spark, Kubernetes, Docker",2024-06-17,cdi
+salon_emploi_Fes_2025-171,Développeur .NET,Banque,casa,7000 - 14000 DH,"Node.js, Power BI, Java",12-05-25,Stage
+salon_emploi_Fes_2025-172,Ingénieur BI,Assurance,Remote,144 000 MAD/an,"Java, React, C#, Docker",24/09/2025,CDD
+salon_emploi_Fes_2025-173,Développeur Java,Startup,Remote,216 000 MAD/an,"Docker, Java, Spark",21/02/2025,cdi
+salon_emploi_Fes_2025-174,Développeur Full-Stack,Banque,Fès,Selon profil,"Python, Kubernetes, Spark, Angular",14-07-25,CDD
+salon_emploi_Fes_2025-175,Full stack developer,Startup,Fès,9k-16k MAD,"Power BI, Kubernetes",19-07-24,CDD
+salon_emploi_Fes_2025-176,Data Analyst,Assurance,casa,156 000 MAD/an,"Kubernetes, Spark",14-10-24,Freelance
+salon_emploi_Fes_2025-177,Développeur Full-Stack,Banque,Tanger,,"Angular, Java, Kubernetes",12-07-24,CDD
+salon_emploi_Fes_2025-178,Développeur Full-Stack,ONCF,Tanger,,"C#, Docker, Node.js, Angular, React",03/08/2024,Freelance
+salon_emploi_Fes_2025-179,Ingénieur DevOps,ONCF,Fès,25k-34k MAD,"Angular, Node.js",28-08-24,CDI
+salon_emploi_Fes_2025-180,Développeur .NET,Startup,Casablanca,6000 - 16000 DH,"Angular, C#",24/10/2024,CDD
+salon_emploi_Fes_2025-181,Développeur Full-Stack,OCP,Remote,Selon profil,"Spark, Angular, SQL",2025-08-24,CDI
+salon_emploi_Fes_2025-182,Développeur Java,Assurance,Casablanca,20k-27k MAD,"React, Angular, Kubernetes",05-07-24,Stage
+salon_emploi_Fes_2025-183,Ingénieur BI,CGI,Rabat,14k-17k MAD,"React, Kubernetes",03-06-25,CDD
+salon_emploi_Fes_2025-184,Data Analyst,CGI,Casablanca,,"Angular, Node.js, Python",11-07-24,CDD
+salon_emploi_Fes_2025-185,Développeur .NET,Atos,Tanger,Selon profil,"Node.js, Angular, Power BI, Java, Docker",2025-08-23,Stage
+salon_emploi_Fes_2025-186,Data Analyst,ONCF,Rabat,204 000 MAD/an,"Azure, Python",2024-09-23,CDI
+salon_emploi_Fes_2025-187,Développeur .NET,Startup,Rabat,15k-22k MAD,"C#, SQL",2024-12-18,Freelance
+salon_emploi_Fes_2025-188,Data Engineer,Assurance,Remote,Selon profil,"Power BI, Node.js, C#, Python",27/11/2024,Stage
+salon_emploi_Fes_2025-189,Dev React,OCP,Fès,17000 - 19000 DH,"React, C#, Python",14-12-24,cdi
+salon_emploi_Fes_2025-190,Full stack developer,Assurance,Remote,Selon profil,"Java, Kubernetes",06-08-24,Freelance
+salon_emploi_Fes_2025-191,Data Analyst,CGI,Remote,20k-21k MAD,"SQL, Power BI, React, Docker, Node.js",13/05/2025,Freelance
+salon_emploi_Fes_2025-192,Développeur Full-Stack,Capgemini,Tanger,168 000 MAD/an,"Spark, React, SQL, Power BI, Python",24/06/2024,CDI
+salon_emploi_Fes_2025-193,Développeur .NET,OCP,Rabat,21000 - 26000 DH,"React, Docker, SQL",10/10/2024,cdi
+salon_emploi_Fes_2025-194,Full stack developer,Banque,Tanger,156 000 MAD/an,"C#, SQL",03/10/2024,CDI
+salon_emploi_Fes_2025-195,Data Engineer,OCP,Remote,22k-30k MAD,"Spark, Java, Power BI, SQL",28-11-24,Stage
+salon_emploi_Fes_2025-196,Ingénieur DevOps,Banque,Remote,Selon profil,"Angular, Power BI",10-05-25,Stage
+salon_emploi_Fes_2025-197,Data Scientist,Banque,Rabat,14k-19k MAD,"Kubernetes, Python, Azure, Node.js, SQL",2025-06-18,CDI
+salon_emploi_Fes_2025-198,Développeur Full-Stack,Atos,Rabat,16k-20k MAD,"C#, Kubernetes",2025-04-27,CDD
+salon_emploi_Fes_2025-199,Data Engineer,CGI,Tanger,264 000 MAD/an,"Power BI, C#",09/04/2025,cdi
+salon_emploi_Fes_2025-200,Développeur Java,ONCF,casa,240 000 MAD/an,"Azure, Power BI",2024-10-30,Stage
+salon_emploi_Fes_2025-201,Ingénieur BI,Banque,Casablanca,,"Angular, Node.js, Docker",2024-12-19,CDD
+salon_emploi_Fes_2025-202,Ingénieur BI,Capgemini,Fès,,"Power BI, SQL, Azure, Angular, Java",2024-12-14,CDI
+salon_emploi_Fes_2025-203,Dev React,Assurance,Remote,,"React, Kubernetes, Azure",03-08-24,Stage
+salon_emploi_Fes_2025-204,Développeur Full-Stack,ONCF,Tanger,Selon profil,"Power BI, SQL, Node.js, React",2025-03-06,cdi
+salon_emploi_Fes_2025-205,Dev React,Banque,Fès,17k-22k MAD,"C#, Node.js, Power BI, Azure, React",11-04-25,Stage
+salon_emploi_Fes_2025-206,Développeur Full-Stack,Atos,Remote,9000 - 11000 DH,"React, Spark, C#",2025-04-30,CDD
+salon_emploi_Fes_2025-207,Dev React,Startup,Tanger,Selon profil,"C#, Java, Docker, Kubernetes",16/09/2024,CDI
+salon_emploi_Fes_2025-208,Dev React,Startup,Casablanca,,"Python, Docker",01-08-24,Freelance
+salon_emploi_Fes_2025-209,Développeur Java,Startup,Rabat,,"Java, Angular",2025-06-26,CDI
+salon_emploi_Fes_2025-210,Ingénieur DevOps,Capgemini,Fès,21000 - 30000 DH,"Angular, Power BI, Kubernetes, Python",27-08-25,CDD
+salon_emploi_Fes_2025-211,Data Scientist,Capgemini,Fès,,"Angular, Spark",04/01/2025,CDI
+salon_emploi_Fes_2025-212,Data Engineer,Assurance,Casablanca,144 000 MAD/an,"SQL, Java, Angular, Power BI, Kubernetes",2024-09-11,CDI
+salon_emploi_Fes_2025-213,Data Engineer,Startup,Remote,264 000 MAD/an,"Kubernetes, React, Docker, C#, Spark",14/05/2025,Freelance
+salon_emploi_Fes_2025-214,Data Analyst,Assurance,Casablanca,24k-28k MAD,"Spark, Power BI, SQL",2025-04-24,cdi
+salon_emploi_Fes_2025-215,Data Analyst,Capgemini,Rabat,7k-16k MAD,"Kubernetes, Spark, C#, SQL",19-06-25,Stage
+salon_emploi_Fes_2025-216,Développeur .NET,Capgemini,Rabat,22000 - 27000 DH,"Node.js, Power BI, Python, Spark",2024-07-21,Freelance
+salon_emploi_Fes_2025-217,Full stack developer,Capgemini,casa,,"Java, Azure, React",2025-05-24,Stage
+salon_emploi_Fes_2025-218,Data Engineer,Assurance,Fès,13000 - 20000 DH,"C#, Docker, SQL",07/08/2024,Stage
+salon_emploi_Fes_2025-219,Ingénieur DevOps,CGI,Fès,,"Angular, SQL, Power BI, Kubernetes, React",03/07/2025,CDI
+salon_emploi_Fes_2025-220,Data Scientist,Atos,Remote,,"Java, React, Python",21/02/2025,CDI
+salon_emploi_Fes_2025-221,Dev React,CGI,Rabat,11000 - 20000 DH,"Java, C#, Docker, Spark, Angular",30-10-24,cdi
+salon_emploi_Fes_2025-222,Développeur .NET,ONCF,Remote,Selon profil,"Power BI, Kubernetes, React, Azure, SQL",12-10-24,Freelance
+salon_emploi_Fes_2025-223,Full stack developer,OCP,Remote,,"Python, Angular, Node.js, Kubernetes, C#",20/08/2025,Freelance
+salon_emploi_Fes_2025-224,Développeur Full-Stack,Assurance,Rabat,Selon profil,"Node.js, Python, Angular, SQL",27/06/2025,CDD
+salon_emploi_Fes_2025-225,Data Scientist,Assurance,Remote,288 000 MAD/an,"Azure, Node.js, Power BI, Spark, Python",23-06-24,CDD
+salon_emploi_Fes_2025-226,Data Engineer,OCP,Tanger,16000 - 23000 DH,"Azure, Node.js, SQL",2025-05-03,Stage
+salon_emploi_Fes_2025-227,Data Scientist,ONCF,Remote,Selon profil,"React, Spark",27/11/2024,CDI
+salon_emploi_Fes_2025-228,Data Analyst,Atos,Fès,7000 - 8000 DH,"Python, SQL",2024-07-14,cdi
+salon_emploi_Fes_2025-229,Data Engineer,ONCF,casa,Selon profil,"Spark, Java, Angular, Kubernetes",31/08/2025,cdi
+salon_emploi_Fes_2025-230,Data Scientist,Atos,Fès,Selon profil,"Power BI, Angular, Kubernetes, Python, SQL",05-07-25,CDI
+salon_emploi_Fes_2025-231,Data Analyst,CGI,Rabat,19000 - 25000 DH,"Node.js, Docker, SQL",29/04/2025,Freelance
+salon_emploi_Fes_2025-232,Data Scientist,Assurance,Casablanca,Selon profil,"C#, Kubernetes, Spark, Angular, Azure",2025-01-08,CDD
+salon_emploi_Fes_2025-233,Développeur .NET,OCP,Tanger,120 000 MAD/an,"Node.js, C#",23-09-24,cdi
+salon_emploi_Fes_2025-234,Développeur Java,Assurance,Remote,8000 - 16000 DH,"React, Spark, Power BI, Angular, Kubernetes",16/01/2025,cdi
+salon_emploi_Fes_2025-235,Data Scientist,Atos,Rabat,16k-17k MAD,"C#, Angular",12/11/2024,Stage
+salon_emploi_Fes_2025-236,Data Engineer,Startup,Casablanca,8000 - 10000 DH,"SQL, React",16-05-25,cdi
+salon_emploi_Fes_2025-237,Développeur Java,Atos,Remote,84 000 MAD/an,"Java, Docker, SQL",01/02/2025,Stage
+salon_emploi_Fes_2025-238,Dev React,CGI,Casablanca,19000 - 28000 DH,"Python, Kubernetes",2025-06-15,Stage
+salon_emploi_Fes_2025-239,Développeur Java,Startup,Tanger,12k-18k MAD,"SQL, Docker, C#, Azure, React",2024-09-12,cdi
+salon_emploi_Fes_2025-240,Data Scientist,Capgemini,Rabat,6000 - 15000 DH,"Python, Node.js, Azure, SQL, Kubernetes",29-06-25,CDD
+salon_emploi_Fes_2025-241,Dev React,Capgemini,Tanger,20000 - 29000 DH,"React, Java, Node.js",20/09/2024,CDD
+salon_emploi_Fes_2025-242,Développeur Full-Stack,CGI,Casablanca,21k-31k MAD,"Node.js, SQL",2025-01-16,CDI
+salon_emploi_Fes_2025-243,Data Analyst,CGI,Fès,Selon profil,"Azure, Angular, Spark, Java",2024-10-04,CDI
+salon_emploi_Fes_2025-244,Ingénieur BI,Banque,Rabat,120 000 MAD/an,"Docker, Spark, C#",15-07-24,Freelance
+salon_emploi_Fes_2025-245,Data Scientist,Capgemini,Remote,,"Spark, Azure, Power BI",2024-09-22,CDI
+salon_emploi_Fes_2025-246,Développeur Full-Stack,Atos,Remote,72 000 MAD/an,"SQL, Java, React, Kubernetes, Python",05/12/2024,Freelance
+salon_emploi_Fes_2025-247,Data Engineer,CGI,Rabat,14k-21k MAD,"Python, Angular, React, Java, Kubernetes",02/03/2025,Freelance
+salon_emploi_Fes_2025-248,Ingénieur BI,Banque,Remote,24000 - 25000 DH,"Kubernetes, C#, Azure",28/03/2025,Freelance
+salon_emploi_Fes_2025-249,Data Analyst,ONCF,casa,252 000 MAD/an,"Python, Kubernetes, C#, Power BI, React",07/08/2025,cdi
+salon_emploi_Fes_2025-250,Développeur Java,ONCF,Tanger,Selon profil,"Kubernetes, React, Angular",25/10/2024,Freelance
+salon_emploi_Fes_2025-251,Dev React,CGI,Remote,Selon profil,"Power BI, Node.js",01-06-24,cdi
+salon_emploi_Fes_2025-252,Développeur Full-Stack,CGI,Fès,8000 - 18000 DH,"Spark, Power BI, Docker, Java, Node.js",2024-07-20,CDI
+salon_emploi_Fes_2025-253,Data Analyst,Assurance,casa,11k-21k MAD,"Docker, Kubernetes, Python, Node.js",09-12-24,Freelance
+salon_emploi_Fes_2025-254,Data Analyst,Startup,Casablanca,,"Angular, Docker, Azure, Kubernetes",2024-11-05,Stage
+salon_emploi_Fes_2025-255,Full stack developer,Capgemini,Fès,Selon profil,"SQL, Power BI, Angular",05-11-24,CDI
+salon_emploi_Fes_2025-256,Full stack developer,Capgemini,Fès,Selon profil,"SQL, Angular, Docker, Java",10-04-25,CDD
+salon_emploi_Fes_2025-257,Full stack developer,Capgemini,Rabat,21000 - 31000 DH,"Angular, Azure, Docker, C#",02-04-25,cdi
+salon_emploi_Fes_2025-258,Ingénieur DevOps,OCP,casa,Selon profil,"Node.js, C#, Angular, SQL",2025-04-07,Freelance
+salon_emploi_Fes_2025-259,Développeur Java,Capgemini,Tanger,15000 - 18000 DH,"Angular, Power BI",2025-05-19,cdi
+salon_emploi_Fes_2025-260,Dev React,ONCF,Rabat,276 000 MAD/an,"Node.js, React, Docker, Angular, Python",2024-11-22,Stage
+salon_emploi_Fes_2025-261,Dev React,Capgemini,Remote,,"Kubernetes, Azure, C#, Java, React",10-01-25,Stage
+salon_emploi_Fes_2025-262,Développeur Full-Stack,Banque,Tanger,Selon profil,"Angular, C#, Python, Power BI",2024-12-18,Stage
+salon_emploi_Fes_2025-263,Développeur Full-Stack,ONCF,Rabat,15000 - 22000 DH,"C#, Node.js",31/10/2024,Stage
+salon_emploi_Fes_2025-264,Ingénieur DevOps,CGI,casa,21000 - 30000 DH,"Java, React",2024-12-29,Freelance
+salon_emploi_Fes_2025-265,Dev React,ONCF,Tanger,252 000 MAD/an,"Java, Power BI, SQL, C#",06/12/2024,CDD
+salon_emploi_Fes_2025-266,Data Scientist,Assurance,casa,216 000 MAD/an,"SQL, Angular",30-09-25,cdi
+salon_emploi_Fes_2025-267,Ingénieur DevOps,Startup,Casablanca,Selon profil,"Spark, Kubernetes",2025-05-05,Freelance
+salon_emploi_Fes_2025-268,Développeur Java,CGI,casa,Selon profil,"Spark, SQL",2025-05-12,CDI
+salon_emploi_Fes_2025-269,Data Analyst,CGI,Casablanca,,"Python, Power BI, Node.js",07/09/2025,Freelance
+salon_emploi_Fes_2025-270,Développeur Full-Stack,OCP,Rabat,132 000 MAD/an,"Kubernetes, SQL, Angular, Python",03/08/2025,CDI
+salon_emploi_Fes_2025-271,Dev React,Capgemini,Casablanca,Selon profil,"Docker, Spark, SQL",14/09/2025,CDD
+salon_emploi_Fes_2025-272,Data Engineer,Startup,Casablanca,10k-17k MAD,"Python, React, Spark, Java",2025-01-25,Stage
+salon_emploi_Fes_2025-273,Data Scientist,Assurance,Tanger,7000 - 15000 DH,"Angular, C#",12/10/2024,CDD
+salon_emploi_Fes_2025-274,Data Analyst,OCP,casa,,"Angular, C#",08/07/2025,Freelance
+salon_emploi_Fes_2025-275,Ingénieur DevOps,Assurance,Casablanca,,"Docker, Kubernetes, Python",26-07-24,CDI
+salon_emploi_Fes_2025-276,Ingénieur DevOps,Startup,casa,25k-27k MAD,"Python, Java",30/07/2024,cdi
+salon_emploi_Fes_2025-277,Ingénieur BI,CGI,Casablanca,Selon profil,"Azure, Node.js",2025-02-09,Freelance
+salon_emploi_Fes_2025-278,Dev React,Startup,Casablanca,15000 - 24000 DH,"Azure, Spark, Python, SQL, Docker",23/10/2024,CDI
+salon_emploi_Fes_2025-279,Développeur Full-Stack,CGI,Tanger,17k-25k MAD,"Azure, Angular, C#, Node.js, Python",05-06-24,Stage
+salon_emploi_Fes_2025-280,Développeur .NET,Assurance,casa,20000 - 24000 DH,"Node.js, Kubernetes, Java, SQL, Power BI",15/03/2025,Stage
+salon_emploi_Fes_2025-281,Data Engineer,Banque,Rabat,Selon profil,"Python, Spark, Java",2024-09-03,CDD
+salon_emploi_Fes_2025-282,Data Engineer,OCP,Tanger,,"Python, Azure, Docker, Node.js, Java",07-08-24,CDD
+salon_emploi_Fes_2025-283,Développeur Java,Assurance,Tanger,180 000 MAD/an,"Node.js, Java",13-02-25,cdi
+salon_emploi_Fes_2025-284,Ingénieur DevOps,OCP,casa,8k-18k MAD,"Kubernetes, Node.js, Python",2025-05-26,Stage
+salon_emploi_Fes_2025-285,Full stack developer,Startup,casa,240 000 MAD/an,"Angular, C#, Kubernetes, React, Python",2025-02-01,cdi
+salon_emploi_Fes_2025-286,Développeur Full-Stack,Atos,Fès,Selon profil,"Kubernetes, Python, Docker, Power BI",2025-03-06,CDD
+salon_emploi_Fes_2025-287,Data Analyst,Assurance,casa,,"Java, Power BI",08-12-24,CDD
+salon_emploi_Fes_2025-288,Développeur Java,OCP,Remote,14000 - 21000 DH,"Kubernetes, Azure",2025-07-12,Stage
+salon_emploi_Fes_2025-289,Dev React,OCP,casa,168 000 MAD/an,"Azure, React",08-07-25,Freelance
+salon_emploi_Fes_2025-290,Data Analyst,Banque,Fès,14000 - 17000 DH,"Azure, Java, Python, Node.js",2024-09-23,Freelance
+salon_emploi_Fes_2025-291,Full stack developer,ONCF,Casablanca,10000 - 13000 DH,"React, Angular",12/06/2025,CDI
+salon_emploi_Fes_2025-292,Ingénieur BI,ONCF,Casablanca,6000 - 13000 DH,"Angular, Spark, Power BI",23-10-24,Freelance
+salon_emploi_Fes_2025-293,Ingénieur BI,ONCF,casa,7k-8k MAD,"SQL, Node.js, Power BI, Azure, Docker",12/04/2025,cdi
+salon_emploi_Fes_2025-294,Dev React,ONCF,Tanger,17k-25k MAD,"Power BI, SQL, C#, Spark, Python",11-06-24,Stage
+salon_emploi_Fes_2025-295,Développeur Full-Stack,Capgemini,Fès,7000 - 11000 DH,"Kubernetes, Power BI",11-06-25,Stage
+salon_emploi_Fes_2025-296,Data Scientist,ONCF,Fès,240 000 MAD/an,"C#, Node.js, Azure",03/05/2025,CDI
+salon_emploi_Fes_2025-297,Full stack developer,Assurance,Remote,,"Java, Docker, Angular, Spark",16/05/2025,CDI
+salon_emploi_Fes_2025-298,Full stack developer,Banque,Tanger,25k-28k MAD,"Azure, Spark",2025-01-04,Freelance
+salon_emploi_Fes_2025-299,Développeur Java,Capgemini,Casablanca,18k-24k MAD,"Python, React, C#",16/04/2025,CDI
+salon_emploi_Fes_2025-300,Ingénieur DevOps,Assurance,Rabat,,"Angular, Python, SQL, Power BI",2025-02-13,Freelance
+salon_emploi_Fes_2025-301,Développeur Full-Stack,Capgemini,Remote,,"C#, Node.js",2025-08-12,CDI
+salon_emploi_Fes_2025-302,Data Scientist,ONCF,Tanger,23k-28k MAD,"Power BI, Python",09/06/2025,Freelance
+salon_emploi_Fes_2025-303,Dev React,Assurance,Casablanca,13k-19k MAD,"SQL, Docker",20/06/2024,cdi
+salon_emploi_Fes_2025-304,Développeur .NET,Capgemini,Remote,19000 - 27000 DH,"Spark, Python, C#, React",15/02/2025,cdi
+salon_emploi_Fes_2025-305,Data Analyst,OCP,Casablanca,,"Azure, Kubernetes, Python, Docker",11-07-25,CDI
+salon_emploi_Fes_2025-306,Data Analyst,OCP,Fès,Selon profil,"Docker, Kubernetes, Node.js",2025-02-03,Stage
+salon_emploi_Fes_2025-307,Développeur Java,Startup,casa,20000 - 22000 DH,"Kubernetes, Spark, Node.js, Java, Python",18-04-25,CDD
+salon_emploi_Fes_2025-308,Développeur Java,Capgemini,Casablanca,,"SQL, Angular, Power BI",10-06-24,cdi
+salon_emploi_Fes_2025-309,Développeur .NET,CGI,Fès,120 000 MAD/an,"React, Java, Docker, Power BI",18-06-24,CDD
+salon_emploi_Fes_2025-310,Ingénieur DevOps,Atos,Remote,15000 - 17000 DH,"Java, Kubernetes, Power BI, Angular, Spark",2024-06-21,Freelance
+salon_emploi_Fes_2025-311,Full stack developer,Startup,Rabat,132 000 MAD/an,"Java, Docker, Angular",27-08-24,CDD
+salon_emploi_Fes_2025-312,Dev React,Atos,Tanger,Selon profil,"React, Kubernetes, Java, Docker",12/01/2025,CDD
+salon_emploi_Fes_2025-313,Data Analyst,ONCF,casa,15k-25k MAD,"Python, Node.js, SQL, Power BI",01/06/2024,Stage
+salon_emploi_Fes_2025-314,Data Analyst,Capgemini,Casablanca,,"Spark, Docker, SQL, Angular, Python",27/03/2025,CDI
+salon_emploi_Fes_2025-315,Ingénieur BI,CGI,casa,18k-20k MAD,"Azure, Kubernetes",13-07-25,Stage
+salon_emploi_Fes_2025-316,Ingénieur DevOps,ONCF,Casablanca,216 000 MAD/an,"Kubernetes, Node.js",2025-09-18,CDD
+salon_emploi_Fes_2025-317,Data Engineer,ONCF,Remote,20k-29k MAD,"Azure, React, Kubernetes, Docker",20/01/2025,Stage
+salon_emploi_Fes_2025-318,Développeur Java,ONCF,Casablanca,168 000 MAD/an,"Python, Node.js",09/12/2024,cdi
+salon_emploi_Fes_2025-319,Dev React,Atos,Casablanca,156 000 MAD/an,"Azure, Docker, C#",14-07-24,Stage
+salon_emploi_Fes_2025-320,Développeur Full-Stack,ONCF,Casablanca,12000 - 19000 DH,"Node.js, Angular, Java",03/09/2025,Stage
+salon_emploi_Fes_2025-321,Ingénieur DevOps,Assurance,Remote,23k-32k MAD,"SQL, Python, Java, Kubernetes",2024-11-09,Freelance
+salon_emploi_Fes_2025-322,Data Analyst,Atos,Tanger,7k-12k MAD,"Angular, Java",07-06-24,cdi
+salon_emploi_Fes_2025-323,Développeur .NET,Banque,Casablanca,,"Python, Azure, Java, SQL",2024-06-20,CDD
+salon_emploi_Fes_2025-324,Développeur .NET,Banque,Fès,168 000 MAD/an,"Node.js, Python, C#, Power BI, Angular",2024-10-04,Stage
+salon_emploi_Fes_2025-325,Ingénieur DevOps,OCP,Tanger,,"Power BI, Kubernetes",2025-03-06,CDD
+salon_emploi_Fes_2025-326,Ingénieur DevOps,Atos,Tanger,10000 - 13000 DH,"SQL, Docker, Azure, React",22-09-24,CDI
+salon_emploi_Fes_2025-327,Ingénieur BI,CGI,Fès,,"Power BI, Node.js",2024-07-14,Freelance
+salon_emploi_Fes_2025-328,Full stack developer,ONCF,Fès,16k-22k MAD,"SQL, Power BI, Azure",14/06/2024,CDD
+salon_emploi_Fes_2025-329,Data Analyst,ONCF,Casablanca,84 000 MAD/an,"SQL, Azure, Docker, Angular",2025-01-10,Stage
+salon_emploi_Fes_2025-330,Développeur Full-Stack,Atos,Remote,,"Kubernetes, Angular",23-06-25,Freelance
+salon_emploi_Fes_2025-331,Développeur .NET,CGI,Tanger,12000 - 18000 DH,"Python, Docker",30-04-25,CDD
+salon_emploi_Fes_2025-332,Data Analyst,OCP,Remote,16000 - 21000 DH,"React, Python, Docker, Spark, Java",27-03-25,CDI
+salon_emploi_Fes_2025-333,Data Engineer,Atos,Tanger,168 000 MAD/an,"Azure, React, C#",28/11/2024,Stage
+salon_emploi_Fes_2025-334,Ingénieur BI,Banque,Tanger,,"Angular, C#, Azure, React, Docker",08/06/2025,CDD
+salon_emploi_Fes_2025-335,Ingénieur BI,OCP,Fès,,"Kubernetes, Azure",2024-12-02,CDD
+salon_emploi_Fes_2025-336,Ingénieur DevOps,CGI,casa,16000 - 21000 DH,"Azure, Python, C#",04/06/2024,CDI
+salon_emploi_Fes_2025-337,Data Scientist,OCP,Tanger,Selon profil,"SQL, Kubernetes, Angular",30-10-24,CDD
+salon_emploi_Fes_2025-338,Full stack developer,ONCF,Remote,Selon profil,"Azure, Angular",2025-03-16,CDI
+salon_emploi_Fes_2025-339,Développeur .NET,Assurance,casa,23000 - 33000 DH,"Angular, SQL, Java",30/03/2025,Stage
+salon_emploi_Fes_2025-340,Data Engineer,Startup,Remote,19000 - 23000 DH,"Kubernetes, Java, Node.js, Docker",20/11/2024,CDI
+salon_emploi_Fes_2025-341,Dev React,Assurance,casa,25000 - 31000 DH,"SQL, Docker, Angular, Power BI",14/01/2025,Stage
+salon_emploi_Fes_2025-342,Développeur Full-Stack,OCP,casa,288 000 MAD/an,"Python, Java, C#, Node.js",09/08/2025,Freelance
+salon_emploi_Fes_2025-343,Data Scientist,ONCF,Tanger,14k-15k MAD,"Python, React, Java, Docker, SQL",24/02/2025,cdi
+salon_emploi_Fes_2025-344,Développeur .NET,Atos,Remote,Selon profil,"Node.js, Azure",20/01/2025,Stage
+salon_emploi_Fes_2025-345,Data Engineer,Assurance,Fès,16k-23k MAD,"C#, Java, Power BI, Docker, Node.js",2024-11-02,Stage
+salon_emploi_Fes_2025-346,Développeur Full-Stack,ONCF,casa,288 000 MAD/an,"React, SQL, Docker",04-01-25,Freelance
+salon_emploi_Fes_2025-347,Data Scientist,Banque,Casablanca,Selon profil,"Node.js, Azure, Docker, React",12/07/2024,CDI
+salon_emploi_Fes_2025-348,Dev React,Assurance,Casablanca,,"SQL, React",22/01/2025,Freelance
+salon_emploi_Fes_2025-349,Dev React,Startup,Tanger,Selon profil,"Angular, Spark, C#, Docker, Kubernetes",11/10/2024,cdi
+salon_emploi_Fes_2025-350,Dev React,ONCF,Casablanca,14k-17k MAD,"Docker, Spark, Node.js, Kubernetes, Azure",2025-03-25,Stage
+salon_emploi_Fes_2025-351,Data Analyst,Atos,Casablanca,18000 - 20000 DH,"React, Docker, Node.js",26/11/2024,CDI
+salon_emploi_Fes_2025-352,Ingénieur DevOps,Startup,Remote,,"Node.js, Azure, Python",2024-11-28,cdi
+salon_emploi_Fes_2025-353,Développeur Java,CGI,Rabat,18k-28k MAD,"Python, React, Power BI, Node.js",2025-05-03,cdi
+salon_emploi_Fes_2025-354,Data Analyst,ONCF,Fès,,"Java, SQL, Spark, Angular, Node.js",2025-07-28,cdi
+salon_emploi_Fes_2025-355,Développeur Full-Stack,Banque,Tanger,132 000 MAD/an,"C#, Azure, Power BI",24-06-24,Freelance
+salon_emploi_Fes_2025-356,Full stack developer,Capgemini,Rabat,,"Kubernetes, Java, Angular, React, Spark",22/06/2025,Freelance
+salon_emploi_Fes_2025-357,Data Scientist,OCP,Fès,192 000 MAD/an,"C#, Kubernetes",23-08-25,Freelance
+salon_emploi_Fes_2025-358,Développeur .NET,Capgemini,Remote,16k-18k MAD,"Node.js, SQL, React",06/07/2025,Stage
+salon_emploi_Fes_2025-359,Développeur Java,Capgemini,Fès,23000 - 30000 DH,"C#, Node.js, Spark, Docker, Azure",2024-12-05,Freelance
+salon_emploi_Fes_2025-360,Full stack developer,Assurance,Rabat,,"Kubernetes, Azure, Angular, Spark",2024-10-27,CDD
+salon_emploi_Fes_2025-361,Data Analyst,Banque,Casablanca,288 000 MAD/an,"SQL, Python, Azure, Angular",19-07-24,Stage
+salon_emploi_Fes_2025-362,Ingénieur BI,Startup,Casablanca,17000 - 19000 DH,"SQL, Azure, Node.js",21/09/2025,CDD
+salon_emploi_Fes_2025-363,Développeur Full-Stack,Startup,Fès,168 000 MAD/an,"C#, Azure, Spark, Docker",2024-09-15,CDI
+salon_emploi_Fes_2025-364,Développeur .NET,Startup,Tanger,16k-20k MAD,"Angular, Power BI, C#, Python",09/02/2025,cdi
+salon_emploi_Fes_2025-365,Ingénieur BI,Capgemini,Fès,Selon profil,"Azure, React, Angular, C#, Spark",08-12-24,Stage
+salon_emploi_Fes_2025-366,Développeur Full-Stack,Startup,Rabat,17k-21k MAD,"Angular, Java, C#, Azure, Spark",04-08-25,Stage
+salon_emploi_Fes_2025-367,Développeur .NET,ONCF,Remote,Selon profil,"SQL, Azure, Node.js",21/06/2025,cdi
+salon_emploi_Fes_2025-368,Développeur Java,Atos,Remote,Selon profil,"Power BI, React, Docker, Kubernetes, SQL",18/08/2024,CDI
+salon_emploi_Fes_2025-369,Développeur Full-Stack,Assurance,Casablanca,13000 - 19000 DH,"Node.js, Angular, Docker",2025-03-09,CDD
+salon_emploi_Fes_2025-370,Ingénieur BI,Banque,Remote,Selon profil,"Power BI, C#",24/03/2025,CDI
+salon_emploi_Fes_2025-371,Full stack developer,Startup,Tanger,,"Docker, Python, Power BI",2025-08-31,cdi
+salon_emploi_Fes_2025-372,Développeur .NET,Capgemini,casa,216 000 MAD/an,"Azure, SQL, Angular",24-04-25,CDD
+salon_emploi_Fes_2025-373,Full stack developer,OCP,Fès,24k-27k MAD,"Spark, Node.js, C#",2025-03-05,CDI
+salon_emploi_Fes_2025-374,Dev React,Startup,Rabat,240 000 MAD/an,"Python, Docker, Kubernetes",08/02/2025,CDD
+salon_emploi_Fes_2025-375,Full stack developer,CGI,casa,300 000 MAD/an,"Java, Kubernetes, React, C#, Docker",06-07-25,CDI
+salon_emploi_Fes_2025-376,Data Engineer,Assurance,Remote,,"SQL, Power BI",2024-11-22,cdi
+salon_emploi_Fes_2025-377,Dev React,Banque,Tanger,120 000 MAD/an,"Java, SQL",03/08/2025,Freelance
+salon_emploi_Fes_2025-378,Data Analyst,Atos,casa,108 000 MAD/an,"C#, Kubernetes, Spark, Java",02-04-25,CDD
+salon_emploi_Fes_2025-379,Ingénieur DevOps,ONCF,Remote,Selon profil,"Kubernetes, Node.js, React",28/08/2024,Freelance
+salon_emploi_Fes_2025-380,Développeur Java,OCP,Remote,,"Spark, React, Power BI, Azure, SQL",23-06-25,cdi
+salon_emploi_Fes_2025-381,Ingénieur BI,Capgemini,Tanger,300 000 MAD/an,"C#, Power BI, Azure, Angular, Node.js",2024-07-19,CDI
+salon_emploi_Fes_2025-382,Développeur Java,OCP,Rabat,Selon profil,"React, Kubernetes",2025-07-05,Freelance
+salon_emploi_Fes_2025-383,Développeur Full-Stack,Capgemini,Rabat,,"React, Spark",17/06/2024,Freelance
+salon_emploi_Fes_2025-384,Data Scientist,Banque,Remote,Selon profil,"Azure, Angular, Java",2024-09-24,Stage
+salon_emploi_Fes_2025-385,Développeur Java,ONCF,Remote,,"Azure, Kubernetes, Angular, Spark",2025-08-19,Stage
+salon_emploi_Fes_2025-386,Data Engineer,CGI,Casablanca,,"Power BI, Azure, SQL",2024-06-08,CDD
+salon_emploi_Fes_2025-387,Data Scientist,OCP,Remote,19000 - 20000 DH,"Java, Kubernetes",2024-11-03,CDD
+salon_emploi_Fes_2025-388,Développeur Java,Capgemini,Casablanca,14000 - 15000 DH,"Kubernetes, Azure, C#, Docker",20-10-24,Stage
+salon_emploi_Fes_2025-389,Développeur .NET,Atos,Tanger,20k-22k MAD,"Spark, Power BI",09-09-24,cdi
+salon_emploi_Fes_2025-390,Développeur Full-Stack,Startup,Remote,25k-35k MAD,"Docker, React, Spark",2025-06-07,CDI
+salon_emploi_Fes_2025-391,Data Analyst,Atos,Tanger,,"Java, C#, Spark",31/08/2025,Stage
+salon_emploi_Fes_2025-392,Data Scientist,Startup,Rabat,240 000 MAD/an,"Kubernetes, Angular, Spark, Java, C#",2025-03-24,Freelance
+salon_emploi_Fes_2025-393,Ingénieur BI,Startup,Remote,Selon profil,"Azure, Python",07-02-25,Freelance
+salon_emploi_Fes_2025-394,Data Analyst,Atos,Rabat,,"React, Node.js",13/06/2025,CDI
+salon_emploi_Fes_2025-395,Développeur .NET,Startup,Remote,120 000 MAD/an,"C#, Azure",01-01-25,cdi
+salon_emploi_Fes_2025-396,Développeur .NET,Startup,Rabat,Selon profil,"Docker, Azure, Power BI, Spark",26-05-25,Stage
+salon_emploi_Fes_2025-397,Data Scientist,Startup,casa,24000 - 31000 DH,"Python, Angular, SQL, C#, React",25-02-25,CDI
+salon_emploi_Fes_2025-398,Dev React,ONCF,Remote,108 000 MAD/an,"Spark, React, C#, Python",18-04-25,CDD
+salon_emploi_Fes_2025-399,Data Scientist,OCP,Tanger,,"Kubernetes, Power BI",2025-09-03,CDD
+salon_emploi_Fes_2025-400,Full stack developer,ONCF,Casablanca,Selon profil,"Java, Node.js",23/02/2025,Freelance
+salon_emploi_Fes_2025-401,Développeur .NET,Capgemini,Rabat,25000 - 28000 DH,"Power BI, Node.js",25-07-24,cdi
+salon_emploi_Fes_2025-402,Ingénieur BI,Banque,Casablanca,Selon profil,"Python, Node.js, React, Angular",08/11/2024,CDD
+salon_emploi_Fes_2025-403,Data Engineer,Atos,Fès,,"Azure, React, Angular",25/04/2025,cdi
+salon_emploi_Fes_2025-404,Full stack developer,OCP,Rabat,15k-24k MAD,"Java, Kubernetes, Angular",01-06-24,Freelance
+salon_emploi_Fes_2025-405,Data Scientist,Capgemini,Casablanca,12k-13k MAD,"C#, React, SQL",28/04/2025,Freelance
+salon_emploi_Fes_2025-406,Dev React,Startup,Tanger,Selon profil,"Kubernetes, Docker, Power BI, Spark, React",18-09-25,Freelance
+salon_emploi_Fes_2025-407,Data Engineer,Atos,Fès,Selon profil,"Kubernetes, Java, Azure, Power BI, C#",25/05/2025,Stage
+salon_emploi_Fes_2025-408,Développeur Java,Assurance,Remote,,"Power BI, Python, C#",07-06-25,cdi
+salon_emploi_Fes_2025-409,Développeur Java,Assurance,casa,Selon profil,"C#, Angular, Azure",14-06-25,CDD
+salon_emploi_Fes_2025-410,Développeur Java,Assurance,Casablanca,,"Node.js, SQL, React, Python, Azure",10/09/2024,CDI
+salon_emploi_Fes_2025-411,Data Engineer,OCP,Fès,,"React, Java, Angular, Node.js",29/05/2025,CDD
+salon_emploi_Fes_2025-412,Développeur .NET,Atos,casa,120 000 MAD/an,"Azure, Kubernetes, Power BI, Docker",09/02/2025,Freelance
+salon_emploi_Fes_2025-413,Data Engineer,Capgemini,Casablanca,,"Python, Power BI, Java, Azure, Kubernetes",03/07/2025,cdi
+salon_emploi_Fes_2025-414,Data Analyst,Capgemini,Remote,,"Python, Angular, Power BI, Node.js",07-02-25,Stage
+salon_emploi_Fes_2025-415,Développeur Full-Stack,ONCF,Tanger,144 000 MAD/an,"Power BI, SQL",23/06/2025,CDI
+salon_emploi_Fes_2025-416,Ingénieur BI,OCP,Rabat,156 000 MAD/an,"SQL, Angular",12/09/2025,CDD
+salon_emploi_Fes_2025-417,Développeur Full-Stack,OCP,Casablanca,20k-24k MAD,"Python, Angular, Azure, Node.js",10-06-24,Stage
+salon_emploi_Fes_2025-418,Data Analyst,Banque,Rabat,,"React, Node.js, Angular",26/08/2025,Freelance
+salon_emploi_Fes_2025-419,Développeur .NET,ONCF,Tanger,Selon profil,"Kubernetes, SQL, Angular, React, C#",18/09/2025,Freelance
+salon_emploi_Fes_2025-420,Full stack developer,Banque,Fès,228 000 MAD/an,"Python, C#, Angular, Docker",03-04-25,CDD
+salon_emploi_Fes_2025-421,Full stack developer,Atos,Tanger,,"Angular, React, Spark",15-01-25,CDI
+salon_emploi_Fes_2025-422,Full stack developer,Capgemini,Fès,8k-9k MAD,"Python, Kubernetes",15-01-25,cdi
+salon_emploi_Fes_2025-423,Développeur .NET,Atos,casa,Selon profil,"Spark, Python, Angular, Java, Node.js",2024-10-19,cdi
+salon_emploi_Fes_2025-424,Full stack developer,Capgemini,Casablanca,,"C#, Kubernetes",22/09/2025,cdi
+salon_emploi_Fes_2025-425,Data Engineer,ONCF,Fès,,"Python, Angular, Spark",2025-03-29,cdi
+salon_emploi_Fes_2025-426,Data Scientist,Capgemini,Remote,10000 - 19000 DH,"Python, React, Docker, SQL",04-04-25,Stage
+salon_emploi_Fes_2025-427,Développeur Java,Capgemini,Rabat,6000 - 14000 DH,"Kubernetes, Azure, Docker, Python, Power BI",2025-05-10,CDD
+salon_emploi_Fes_2025-428,Développeur .NET,Startup,Tanger,22000 - 32000 DH,"SQL, Azure, Java",28/06/2025,CDD
+salon_emploi_Fes_2025-429,Ingénieur DevOps,ONCF,Fès,,"Spark, SQL, C#, Kubernetes, Azure",18/06/2025,Freelance
+salon_emploi_Fes_2025-430,Développeur Full-Stack,Atos,Casablanca,17000 - 22000 DH,"C#, Kubernetes, Python",15/05/2025,CDD
+salon_emploi_Fes_2025-431,Full stack developer,Banque,casa,Selon profil,"Kubernetes, Docker",18-06-24,CDD
+salon_emploi_Fes_2025-432,Full stack developer,Atos,Casablanca,204 000 MAD/an,"Kubernetes, Azure",2025-06-22,Freelance
+salon_emploi_Fes_2025-433,Data Engineer,Banque,Fès,156 000 MAD/an,"React, Java, Spark, SQL, Node.js",2025-02-25,Freelance
+salon_emploi_Fes_2025-434,Data Engineer,ONCF,Remote,Selon profil,"Python, Docker, React, Node.js, Angular",2024-06-30,cdi
+salon_emploi_Fes_2025-435,Développeur .NET,Atos,Rabat,6000 - 14000 DH,"Node.js, Angular",08-08-25,Freelance
+salon_emploi_Fes_2025-436,Dev React,Atos,Casablanca,,"Java, Kubernetes, Power BI",12/06/2025,Stage
+salon_emploi_Fes_2025-437,Full stack developer,Banque,Tanger,7k-16k MAD,"React, Angular, Java, C#",16-09-24,CDI
+salon_emploi_Fes_2025-438,Data Engineer,Startup,Rabat,204 000 MAD/an,"C#, Java, Python, Docker",2025-09-27,CDD
+salon_emploi_Fes_2025-439,Dev React,ONCF,Tanger,15000 - 16000 DH,"Power BI, Docker, Kubernetes",22/09/2025,Freelance
+salon_emploi_Fes_2025-440,Data Scientist,ONCF,Rabat,Selon profil,"Spark, Kubernetes, SQL",2024-11-09,Freelance
+salon_emploi_Fes_2025-441,Full stack developer,Startup,Rabat,Selon profil,"Java, Python",2024-09-24,CDD
+salon_emploi_Fes_2025-442,Data Analyst,Atos,Fès,108 000 MAD/an,"C#, Spark, SQL, Python",25-02-25,Freelance
+salon_emploi_Fes_2025-443,Full stack developer,CGI,Fès,84 000 MAD/an,"Java, Python, SQL, Docker, Kubernetes",2024-07-23,CDD
+salon_emploi_Fes_2025-444,Data Engineer,Banque,Tanger,17000 - 21000 DH,"Python, Spark, Docker",21-08-25,Freelance
+salon_emploi_Fes_2025-445,Data Engineer,ONCF,Casablanca,8000 - 10000 DH,"Kubernetes, SQL",24-05-25,CDI
+salon_emploi_Fes_2025-446,Full stack developer,ONCF,Tanger,21k-25k MAD,"SQL, Node.js, Java",04-07-25,cdi
+salon_emploi_Fes_2025-447,Data Engineer,CGI,Fès,20k-29k MAD,"Kubernetes, Java, Docker",31-03-25,Stage
+salon_emploi_Fes_2025-448,Ingénieur BI,Assurance,Remote,21000 - 26000 DH,"Azure, Node.js",2024-09-04,CDI
+salon_emploi_Fes_2025-449,Full stack developer,Capgemini,Casablanca,,"Docker, Java, Spark, Power BI, Python",26-10-24,cdi
+salon_emploi_Fes_2025-450,Dev React,CGI,Remote,,"Python, SQL",2024-12-27,cdi
+salon_emploi_Fes_2025-451,Data Scientist,ONCF,Rabat,Selon profil,"Azure, Java, SQL, Spark, C#",2024-09-04,Freelance
+salon_emploi_Fes_2025-452,Développeur Java,Assurance,casa,13000 - 20000 DH,"Angular, Python, Node.js",05/10/2024,Stage
+salon_emploi_Fes_2025-453,Ingénieur BI,Capgemini,Fès,7k-9k MAD,"React, Python, Angular",23/06/2025,cdi
+salon_emploi_Fes_2025-454,Data Scientist,Banque,Casablanca,,"SQL, Spark, Java, Angular",16/02/2025,CDI
+salon_emploi_Fes_2025-455,Développeur Java,Assurance,Rabat,228 000 MAD/an,"React, Python, Kubernetes, Node.js",07/09/2025,cdi
+salon_emploi_Fes_2025-456,Data Scientist,Startup,Rabat,72 000 MAD/an,"Angular, React, Docker, Power BI",30-05-25,Freelance
+salon_emploi_Fes_2025-457,Full stack developer,ONCF,casa,288 000 MAD/an,"Kubernetes, Spark, C#, React, SQL",01/02/2025,Freelance
+salon_emploi_Fes_2025-458,Développeur Java,Atos,Casablanca,15000 - 21000 DH,"SQL, Java",2024-11-08,cdi
+salon_emploi_Fes_2025-459,Ingénieur DevOps,ONCF,Rabat,Selon profil,"Docker, Kubernetes, Spark, Python, C#",13/07/2025,Freelance
+salon_emploi_Fes_2025-460,Développeur Full-Stack,Assurance,Fès,72 000 MAD/an,"Power BI, Kubernetes, Angular, C#, React",05-09-25,CDI
+salon_emploi_Fes_2025-461,Développeur Java,Capgemini,casa,Selon profil,"Docker, Angular, Node.js, SQL, Python",31-03-25,Freelance
+salon_emploi_Fes_2025-462,Ingénieur BI,Banque,casa,192 000 MAD/an,"Power BI, Azure, React, Kubernetes",2025-02-21,cdi
+salon_emploi_Fes_2025-463,Data Analyst,OCP,Rabat,10k-19k MAD,"C#, Python",2024-07-08,CDD
+salon_emploi_Fes_2025-464,Ingénieur DevOps,Assurance,Tanger,7k-10k MAD,"Angular, Power BI, React",18/06/2024,Stage
+salon_emploi_Fes_2025-465,Data Scientist,Startup,Casablanca,Selon profil,"Node.js, C#, Power BI, Python, Spark",06-10-24,Freelance
+salon_emploi_Fes_2025-466,Data Engineer,Startup,Casablanca,Selon profil,"React, Spark, C#, Java",24/03/2025,CDD
+salon_emploi_Fes_2025-467,Ingénieur BI,Atos,casa,216 000 MAD/an,"Java, SQL, React",22/11/2024,CDD
+salon_emploi_Fes_2025-468,Développeur Full-Stack,Startup,Casablanca,,"Spark, Angular",2024-10-17,CDI
+salon_emploi_Fes_2025-469,Data Engineer,Assurance,Casablanca,204 000 MAD/an,"Spark, Azure, C#",2025-01-01,CDD
+salon_emploi_Fes_2025-470,Data Analyst,Capgemini,Remote,,"Spark, Python, React, Kubernetes, Azure",2025-05-01,CDI
+salon_emploi_Fes_2025-471,Ingénieur BI,Startup,Fès,16000 - 21000 DH,"Python, React, C#",28-06-25,Freelance
+salon_emploi_Fes_2025-472,Ingénieur DevOps,Banque,casa,180 000 MAD/an,"Spark, C#, Azure, Angular, Python",02/07/2024,Freelance
+salon_emploi_Fes_2025-473,Data Engineer,Assurance,Remote,132 000 MAD/an,"Kubernetes, Azure, Java",2024-07-02,Stage
+salon_emploi_Fes_2025-474,Développeur Full-Stack,Banque,Rabat,Selon profil,"Angular, Python, Kubernetes",02/06/2025,Freelance
+salon_emploi_Fes_2025-475,Ingénieur DevOps,OCP,Fès,,"SQL, Power BI, Kubernetes, Spark, Docker",11-12-24,cdi
+salon_emploi_Fes_2025-476,Développeur .NET,Startup,Casablanca,,"Angular, Docker",22/03/2025,CDI
+salon_emploi_Fes_2025-477,Développeur Java,Banque,Tanger,6000 - 8000 DH,"Angular, Spark, Power BI",05-07-24,Stage
+salon_emploi_Fes_2025-478,Dev React,Capgemini,Fès,12k-21k MAD,"C#, Azure",19/09/2024,Stage
+salon_emploi_Fes_2025-479,Ingénieur BI,Capgemini,Rabat,96 000 MAD/an,"Kubernetes, React, Angular",29/05/2025,CDD
+salon_emploi_Fes_2025-480,Full stack developer,Banque,Fès,Selon profil,"C#, Azure, Python",10/04/2025,Freelance
+salon_emploi_Fes_2025-481,Ingénieur BI,Startup,Rabat,144 000 MAD/an,"Angular, SQL, Spark, React",27-09-25,Stage
+salon_emploi_Fes_2025-482,Data Engineer,Assurance,casa,240 000 MAD/an,"Angular, Node.js, Java, Azure, SQL",30-01-25,CDD
+salon_emploi_Fes_2025-483,Full stack developer,ONCF,Rabat,156 000 MAD/an,"Docker, C#",30-09-24,Stage
+salon_emploi_Fes_2025-484,Ingénieur BI,Startup,Fès,Selon profil,"Power BI, Kubernetes, Docker",2025-08-08,CDD
+salon_emploi_Fes_2025-485,Ingénieur DevOps,Capgemini,Fès,,"C#, Node.js",15/12/2024,CDD
+salon_emploi_Fes_2025-486,Développeur Full-Stack,Atos,Rabat,20k-22k MAD,"Python, Docker, Node.js, Azure, SQL",2025-02-23,Stage
+salon_emploi_Fes_2025-487,Data Analyst,Atos,casa,13k-17k MAD,"Spark, React, Docker",07/11/2024,CDD
+salon_emploi_Fes_2025-488,Développeur Full-Stack,Capgemini,Casablanca,Selon profil,"C#, Java, Kubernetes, Power BI",2024-08-16,cdi
+salon_emploi_Fes_2025-489,Développeur .NET,Atos,Casablanca,9k-12k MAD,"Docker, C#, React, Python, Kubernetes",12-12-24,cdi
+salon_emploi_Fes_2025-490,Développeur Full-Stack,OCP,Tanger,,"Kubernetes, Azure, Spark, Node.js, Power BI",2025-07-23,cdi
+salon_emploi_Fes_2025-491,Dev React,OCP,Rabat,Selon profil,"Docker, Power BI",12-08-24,CDI
+salon_emploi_Fes_2025-492,Full stack developer,Atos,Casablanca,Selon profil,"Node.js, Python, Kubernetes, Spark, Azure",31/07/2024,CDD
+salon_emploi_Fes_2025-493,Data Scientist,OCP,Rabat,9k-18k MAD,"Power BI, Angular, Azure",2024-07-14,Freelance
+salon_emploi_Fes_2025-494,Développeur Java,CGI,Fès,19000 - 29000 DH,"Power BI, Java",09-02-25,Freelance
+salon_emploi_Fes_2025-495,Ingénieur BI,OCP,Fès,21000 - 31000 DH,"Docker, React, Python, Kubernetes",2025-01-09,cdi
+salon_emploi_Fes_2025-496,Développeur Java,Capgemini,casa,108 000 MAD/an,"Kubernetes, Node.js",15/03/2025,Stage
+salon_emploi_Fes_2025-497,Développeur Full-Stack,Capgemini,casa,Selon profil,"Spark, Azure",12/09/2024,cdi
+salon_emploi_Fes_2025-498,Ingénieur DevOps,Startup,Fès,Selon profil,"Python, React, C#, Power BI, Docker",2025-04-05,CDI
+salon_emploi_Fes_2025-499,Dev React,Atos,Casablanca,,"Power BI, C#, Azure",2024-06-18,Freelance
+salon_emploi_Fes_2025-500,Ingénieur DevOps,ONCF,Fès,Selon profil,"Azure, Power BI, Kubernetes",03/07/2024,CDI
+salon_emploi_Fes_2025-501,Ingénieur BI,Assurance,Tanger,,"Java, Azure",12/10/2024,Freelance
+salon_emploi_Fes_2025-502,Data Scientist,Banque,Remote,24000 - 34000 DH,"Python, React",17/03/2025,CDI
+salon_emploi_Fes_2025-503,Full stack developer,CGI,casa,,"Python, Azure, Node.js, Kubernetes, Spark",21/06/2025,CDD
+salon_emploi_Fes_2025-504,Développeur .NET,Capgemini,Fès,252 000 MAD/an,"Java, Kubernetes, Azure",02/02/2025,Stage
+salon_emploi_Fes_2025-505,Dev React,Startup,Remote,16k-20k MAD,"Java, Spark, Kubernetes",16-11-24,Stage
+salon_emploi_Fes_2025-506,Ingénieur BI,Capgemini,Fès,Selon profil,"Azure, Angular, React",2025-08-13,Freelance
+salon_emploi_Fes_2025-507,Data Engineer,Assurance,Rabat,Selon profil,"Kubernetes, Java, Docker, Python",13/08/2025,CDI
+salon_emploi_Fes_2025-508,Dev React,OCP,casa,180 000 MAD/an,"React, Python, Node.js",17-08-24,cdi
+salon_emploi_Fes_2025-509,Ingénieur BI,ONCF,Rabat,24k-29k MAD,"Power BI, Python, Docker",19/04/2025,CDI
+salon_emploi_Fes_2025-510,Développeur Java,ONCF,Tanger,Selon profil,"C#, Kubernetes, Docker, Node.js, Java",2025-01-10,CDI
+salon_emploi_Fes_2025-511,Data Engineer,Capgemini,Fès,9000 - 16000 DH,"Azure, Java, SQL, Python",2025-03-25,cdi
+salon_emploi_Fes_2025-512,Développeur .NET,Assurance,Casablanca,19000 - 25000 DH,"Angular, React",2025-05-13,CDD
+salon_emploi_Fes_2025-513,Ingénieur DevOps,Capgemini,Tanger,120 000 MAD/an,"Docker, Python, Azure, Angular, Spark",14/07/2024,Freelance
+salon_emploi_Fes_2025-514,Full stack developer,OCP,casa,12k-17k MAD,"Docker, Python, Node.js, Power BI",14-11-24,CDI
+salon_emploi_Fes_2025-515,Développeur Java,Assurance,Remote,22000 - 24000 DH,"Java, SQL",13-11-24,CDI
+salon_emploi_Fes_2025-516,Ingénieur BI,Capgemini,casa,12000 - 13000 DH,"Kubernetes, C#, React",22/09/2025,Freelance
+salon_emploi_Fes_2025-517,Développeur .NET,Startup,Fès,12k-17k MAD,"SQL, Power BI, C#, Python, Node.js",2024-10-30,CDD
+salon_emploi_Fes_2025-518,Data Engineer,Startup,Rabat,Selon profil,"Node.js, Spark, Kubernetes, React",04/06/2024,Stage
+salon_emploi_Fes_2025-519,Full stack developer,Banque,casa,Selon profil,"React, C#, Java, Node.js, SQL",17/11/2024,CDI
+salon_emploi_Fes_2025-520,Dev React,Startup,Rabat,,"SQL, Power BI, Docker, Angular, Python",02/08/2025,Stage
+salon_emploi_Fes_2025-521,Data Analyst,Banque,Remote,Selon profil,"React, Python, Power BI",2024-10-05,CDD
+salon_emploi_Fes_2025-522,Développeur Java,ONCF,Tanger,6000 - 13000 DH,"Power BI, Node.js, C#, React",2024-08-19,Freelance
+salon_emploi_Fes_2025-523,Data Engineer,Startup,Fès,Selon profil,"Power BI, Spark, Azure, SQL, Java",2024-11-01,Stage
+salon_emploi_Fes_2025-524,Ingénieur BI,CGI,casa,22k-32k MAD,"Docker, Angular, Java, Azure",28/04/2025,CDI
+salon_emploi_Fes_2025-525,Data Engineer,OCP,Fès,15k-25k MAD,"React, Angular, SQL, Python",2024-07-11,CDI
+salon_emploi_Fes_2025-526,Développeur .NET,Atos,casa,7000 - 15000 DH,"Docker, Azure, SQL",01/09/2025,Stage
+salon_emploi_Fes_2025-527,Ingénieur DevOps,Assurance,Fès,,"Spark, Kubernetes, Python",2025-07-26,CDD
+salon_emploi_Fes_2025-528,Data Engineer,CGI,casa,15000 - 18000 DH,"Spark, Azure",2024-11-06,Freelance
+salon_emploi_Fes_2025-529,Développeur .NET,OCP,casa,19000 - 20000 DH,"Docker, Kubernetes, SQL, Java, Angular",02-05-25,Freelance
+salon_emploi_Fes_2025-530,Ingénieur BI,Banque,Fès,264 000 MAD/an,"SQL, Power BI, React, Spark, Python",29/07/2025,Stage
+salon_emploi_Fes_2025-531,Développeur .NET,ONCF,Tanger,,"SQL, Docker, Azure, Power BI",06/10/2024,Stage
+salon_emploi_Fes_2025-532,Data Engineer,CGI,Fès,7k-16k MAD,"Azure, Docker, Kubernetes, Python, C#",13-03-25,Stage
+salon_emploi_Fes_2025-533,Data Analyst,Assurance,Remote,Selon profil,"Power BI, C#, Java, React",2025-09-28,cdi
+salon_emploi_Fes_2025-534,Data Analyst,Startup,Casablanca,25k-33k MAD,"Spark, Python",30/06/2024,Freelance
+salon_emploi_Fes_2025-535,Développeur Java,Assurance,Rabat,168 000 MAD/an,"Java, Node.js, C#, Kubernetes, Azure",24/11/2024,CDI
+salon_emploi_Fes_2025-536,Ingénieur BI,OCP,Tanger,,"Spark, Java, SQL",03-02-25,Freelance
+salon_emploi_Fes_2025-537,Dev React,CGI,Casablanca,13k-14k MAD,"Azure, Kubernetes, Docker",17/03/2025,Freelance
+salon_emploi_Fes_2025-538,Développeur Full-Stack,Assurance,Remote,15k-23k MAD,"Spark, Node.js",02-09-24,Stage
+salon_emploi_Fes_2025-539,Développeur Java,Banque,Remote,7000 - 10000 DH,"Angular, C#",22/08/2025,Freelance
+salon_emploi_Fes_2025-540,Dev React,Banque,casa,252 000 MAD/an,"Java, Angular, Docker",17/09/2024,CDI
+salon_emploi_Fes_2025-541,Data Analyst,Banque,Remote,120 000 MAD/an,"Node.js, Docker, C#, Power BI",03/12/2024,cdi
+salon_emploi_Fes_2025-542,Dev React,Startup,Casablanca,9000 - 16000 DH,"Power BI, Kubernetes",20/01/2025,CDD
+salon_emploi_Fes_2025-543,Full stack developer,Startup,Tanger,,"Docker, Azure, C#, Java",2024-08-02,CDD
+salon_emploi_Fes_2025-544,Data Scientist,Banque,Fès,264 000 MAD/an,"Java, Angular, Docker",11/02/2025,CDI
+salon_emploi_Fes_2025-545,Ingénieur DevOps,Banque,Fès,,"Java, SQL, React",27/01/2025,CDI
+salon_emploi_Fes_2025-546,Data Engineer,Banque,Fès,24k-25k MAD,"Angular, SQL",25/11/2024,Stage
+salon_emploi_Fes_2025-547,Développeur Full-Stack,ONCF,Remote,21k-23k MAD,"React, Kubernetes",16-04-25,Stage
+salon_emploi_Fes_2025-548,Data Analyst,ONCF,Remote,11k-16k MAD,"Angular, Java, React, Azure, SQL",2025-07-03,cdi
+salon_emploi_Fes_2025-549,Dev React,ONCF,casa,22000 - 31000 DH,"Python, SQL, Kubernetes, Java, React",2025-04-12,cdi
+salon_emploi_Fes_2025-550,Data Scientist,CGI,Casablanca,6000 - 13000 DH,"SQL, React, Azure, Spark, Angular",2024-11-29,Freelance
+salon_emploi_Fes_2025-551,Ingénieur DevOps,Startup,Remote,,"Azure, Java, Kubernetes",14/08/2025,CDI
+salon_emploi_Fes_2025-552,Développeur Full-Stack,Capgemini,Rabat,108 000 MAD/an,"Power BI, Docker, Node.js, Spark",17-10-24,cdi
+salon_emploi_Fes_2025-553,Développeur Java,CGI,Tanger,22000 - 30000 DH,"C#, Kubernetes, Docker, Spark, Power BI",17-02-25,CDI
+salon_emploi_Fes_2025-554,Ingénieur BI,Capgemini,casa,16000 - 26000 DH,"Spark, Kubernetes",22/04/2025,Freelance
+salon_emploi_Fes_2025-555,Développeur .NET,Banque,Fès,Selon profil,"Power BI, Spark, Kubernetes, Python",11/06/2025,CDI
+salon_emploi_Fes_2025-556,Ingénieur BI,ONCF,Tanger,240 000 MAD/an,"Spark, Kubernetes",24-09-24,cdi
+salon_emploi_Fes_2025-557,Développeur .NET,Startup,Casablanca,,"Docker, Azure, Kubernetes, C#",2024-07-12,Stage
+salon_emploi_Fes_2025-558,Data Analyst,Banque,Casablanca,84 000 MAD/an,"Azure, React, Python, Spark, Node.js",18/12/2024,CDD
+salon_emploi_Fes_2025-559,Dev React,Banque,Tanger,21k-23k MAD,"Power BI, Angular, Kubernetes, Python, Docker",2024-09-15,cdi
+salon_emploi_Fes_2025-560,Data Engineer,Assurance,Remote,16k-17k MAD,"Node.js, Docker",01/01/2025,CDI
+salon_emploi_Fes_2025-561,Ingénieur DevOps,CGI,casa,72 000 MAD/an,"React, Python, Angular, Java",19/06/2025,cdi
+salon_emploi_Fes_2025-562,Data Scientist,Capgemini,Tanger,25000 - 32000 DH,"SQL, Python, Power BI, C#, React",25/07/2025,cdi
+salon_emploi_Fes_2025-563,Data Scientist,Atos,Remote,20k-23k MAD,"Python, Node.js, Angular",23/12/2024,CDI
+salon_emploi_Fes_2025-564,Data Analyst,Assurance,Casablanca,228 000 MAD/an,"C#, Python, React",01/08/2025,Stage
+salon_emploi_Fes_2025-565,Dev React,CGI,Casablanca,216 000 MAD/an,"Java, Node.js, Python, SQL",2024-11-15,Freelance
+salon_emploi_Fes_2025-566,Data Analyst,ONCF,Fès,18000 - 23000 DH,"Angular, Node.js",14-06-24,Freelance
+salon_emploi_Fes_2025-567,Full stack developer,OCP,Rabat,15000 - 24000 DH,"React, Angular, SQL, C#, Spark",10-10-24,CDI
+salon_emploi_Fes_2025-568,Ingénieur DevOps,Banque,Tanger,11k-19k MAD,"Angular, Node.js",2025-04-27,Freelance
+salon_emploi_Fes_2025-569,Développeur Full-Stack,Assurance,Tanger,,"Power BI, Azure",22/09/2024,cdi
+salon_emploi_Fes_2025-570,Développeur .NET,OCP,Fès,276 000 MAD/an,"React, C#",26/05/2025,CDI
+salon_emploi_Fes_2025-571,Ingénieur DevOps,Atos,Tanger,Selon profil,"SQL, Python",15-06-25,Freelance
+salon_emploi_Fes_2025-572,Développeur Java,ONCF,Rabat,20000 - 29000 DH,"Azure, Docker",07-07-25,cdi
+salon_emploi_Fes_2025-573,Ingénieur DevOps,Startup,Casablanca,Selon profil,"Python, Node.js, Kubernetes, Spark",2024-08-13,CDI
+salon_emploi_Fes_2025-574,Data Analyst,ONCF,Rabat,,"Azure, Node.js, C#",11-06-24,cdi
+salon_emploi_Fes_2025-575,Ingénieur DevOps,CGI,Remote,192 000 MAD/an,"Power BI, Kubernetes, Azure",2024-10-04,cdi
+salon_emploi_Fes_2025-576,Full stack developer,Atos,Remote,9k-12k MAD,"Docker, SQL, Angular",01/04/2025,cdi
+salon_emploi_Fes_2025-577,Full stack developer,Atos,Fès,192 000 MAD/an,"React, Java, Power BI",2025-03-19,CDD
+salon_emploi_Fes_2025-578,Data Scientist,Atos,Remote,22000 - 25000 DH,"Angular, React, Kubernetes, Docker, Java",2025-06-23,Freelance
+salon_emploi_Fes_2025-579,Développeur .NET,Assurance,casa,108 000 MAD/an,"SQL, Power BI",2024-07-14,cdi
+salon_emploi_Fes_2025-580,Data Scientist,ONCF,casa,180 000 MAD/an,"Angular, Power BI, Azure, C#, Python",03-09-25,CDI
+salon_emploi_Fes_2025-581,Data Analyst,Atos,casa,,"Azure, Spark, Angular",2025-05-09,Stage
+salon_emploi_Fes_2025-582,Dev React,Assurance,casa,276 000 MAD/an,"Python, Azure, Angular",09/04/2025,CDI
+salon_emploi_Fes_2025-583,Data Analyst,Atos,Fès,240 000 MAD/an,"React, SQL, Python, Docker",21-07-25,Freelance
+salon_emploi_Fes_2025-584,Data Engineer,OCP,Tanger,Selon profil,"Spark, Python, Java",2025-04-01,cdi
+salon_emploi_Fes_2025-585,Développeur .NET,Atos,Remote,10k-11k MAD,"Node.js, C#, React",2025-03-05,Freelance
+salon_emploi_Fes_2025-586,Ingénieur DevOps,Atos,Tanger,252 000 MAD/an,"SQL, React, Java, Python",21-07-24,Stage
+salon_emploi_Fes_2025-587,Dev React,Capgemini,Casablanca,Selon profil,"Power BI, Spark, React",2025-02-03,CDD
+salon_emploi_Fes_2025-588,Développeur .NET,Atos,Fès,,"Power BI, Python",08/07/2025,cdi
+salon_emploi_Fes_2025-589,Ingénieur DevOps,Banque,Casablanca,14000 - 19000 DH,"Python, C#, Node.js",2025-07-08,CDD
+salon_emploi_Fes_2025-590,Data Engineer,OCP,casa,25k-31k MAD,"C#, Azure, SQL, Node.js",30-12-24,CDI
+salon_emploi_Fes_2025-591,Développeur .NET,Assurance,Casablanca,24k-25k MAD,"Kubernetes, Spark",16-11-24,Stage
+salon_emploi_Fes_2025-592,Data Scientist,ONCF,casa,16000 - 25000 DH,"Kubernetes, Power BI, React, Angular, C#",20-09-25,CDD
+salon_emploi_Fes_2025-593,Développeur Java,OCP,Rabat,8000 - 12000 DH,"Azure, Spark",2025-02-21,CDI
+salon_emploi_Fes_2025-594,Développeur .NET,ONCF,Tanger,,"React, SQL",12/07/2024,CDD
+salon_emploi_Fes_2025-595,Ingénieur DevOps,Assurance,Remote,Selon profil,"Angular, Power BI, Node.js",2025-06-22,Freelance
+salon_emploi_Fes_2025-596,Développeur Full-Stack,Banque,Remote,,"Angular, Azure, Kubernetes, React",26/06/2024,cdi
+salon_emploi_Fes_2025-597,Développeur Full-Stack,Capgemini,Rabat,,"Python, Node.js, Power BI",22/08/2024,CDD
+salon_emploi_Fes_2025-598,Dev React,Banque,Remote,Selon profil,"React, SQL, Python, Docker, Azure",2024-06-07,CDI
+salon_emploi_Fes_2025-599,Data Scientist,Atos,Casablanca,,"SQL, Power BI, Node.js, Spark, Java",12/05/2025,CDI
+salon_emploi_Fes_2025-600,Ingénieur DevOps,OCP,Tanger,Selon profil,"Angular, Kubernetes",2025-03-23,CDD
+salon_emploi_Fes_2025-601,Développeur .NET,Assurance,Tanger,288 000 MAD/an,"Power BI, SQL, Kubernetes, Docker",29/12/2024,CDD
+salon_emploi_Fes_2025-602,Data Analyst,CGI,Remote,,"C#, Kubernetes, Docker, Java, Python",2025-01-31,Stage
+salon_emploi_Fes_2025-603,Data Analyst,OCP,Casablanca,16k-25k MAD,"Python, Angular, Kubernetes, Java, SQL",15/08/2025,CDD
+salon_emploi_Fes_2025-604,Data Scientist,Atos,Fès,8000 - 11000 DH,"Java, Spark, Docker",06/11/2024,CDD
+salon_emploi_Fes_2025-605,Ingénieur DevOps,Startup,casa,16000 - 18000 DH,"Spark, SQL",03/01/2025,Stage
+salon_emploi_Fes_2025-606,Data Analyst,CGI,Fès,96 000 MAD/an,"Power BI, Azure, Spark, React, C#",2025-09-23,CDI
+salon_emploi_Fes_2025-607,Développeur .NET,Startup,Tanger,11000 - 13000 DH,"Python, Java, Kubernetes, Node.js, SQL",22-09-24,Freelance
+salon_emploi_Fes_2025-608,Dev React,Assurance,Tanger,,"Power BI, Python",12/05/2025,CDD
+salon_emploi_Fes_2025-609,Dev React,Assurance,casa,Selon profil,"Python, React, Java",30-08-24,CDD
+salon_emploi_Fes_2025-610,Développeur .NET,Assurance,Remote,17k-20k MAD,"React, Azure, Kubernetes",25/02/2025,CDI

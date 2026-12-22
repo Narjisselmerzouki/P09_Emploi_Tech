@@ -1,0 +1,3602 @@
+[
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Full-Stack",
+  "ville": "Casablanca",
+  "competences": [
+   "Node.js",
+   "Docker",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "React",
+   "SQL",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "Power BI",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Kubernetes",
+   "Docker",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur Full-Stack",
+  "ville": "Rabat",
+  "competences": [
+   "C#",
+   "Kubernetes",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "Java",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "Python",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "SQL",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Dev React",
+  "ville": "Paris",
+  "competences": [
+   "Java",
+   "Angular",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur .NET",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "Spark",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Docker",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Dev React",
+  "ville": "Rabat",
+  "competences": [
+   "Kubernetes",
+   "Python",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "Azure",
+   "Python",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Data Analyst",
+  "ville": "Rabat",
+  "competences": [
+   "Azure",
+   "React",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur .NET",
+  "ville": "Montréal",
+  "competences": [
+   "Angular",
+   "Node.js",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "Angular",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Docker",
+   "Python",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Node.js",
+   "Python",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "Azure",
+   "Node.js",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Dev React",
+  "ville": "Paris",
+  "competences": [
+   "Azure",
+   "Node.js",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Azure",
+   "Docker",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Full stack developer",
+  "ville": "Paris",
+  "competences": [
+   "Power BI",
+   "Spark",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Fès",
+  "competences": [
+   "Azure",
+   "Angular",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur Full-Stack",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "C#",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Dev React",
+  "ville": "Casablanca",
+  "competences": [
+   "Kubernetes",
+   "Angular",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Full-Stack",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "Power BI",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Angular",
+   "Python",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Développeur Java",
+  "ville": "Rabat",
+  "competences": [
+   "SQL",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Ingénieur BI",
+  "ville": "Casablanca",
+  "competences": [
+   "React",
+   "Angular",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "SQL",
+   "Python",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Data Scientist",
+  "ville": "Montréal",
+  "competences": [
+   "SQL",
+   "Angular",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "React",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Azure",
+   "Kubernetes",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Full stack developer",
+  "ville": "Casablanca",
+  "competences": [
+   "C#",
+   "Kubernetes",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Full stack developer",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "SQL",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur Java",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "Angular",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Dev React",
+  "ville": "Casablanca",
+  "competences": [
+   "React",
+   "C#",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Dev React",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "Kubernetes",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "React",
+   "SQL",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "Azure",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Data Scientist",
+  "ville": "Casablanca",
+  "competences": [
+   "Kubernetes",
+   "Docker",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "Kubernetes",
+   "SQL",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur DevOps",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "Node.js",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Angular",
+   "Kubernetes",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Java",
+   "React",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Full stack developer",
+  "ville": "Casablanca",
+  "competences": [
+   "Docker",
+   "Java",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur DevOps",
+  "ville": "Rabat",
+  "competences": [
+   "Java",
+   "Angular",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "Power BI",
+   "Kubernetes",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Full-Stack",
+  "ville": "Rabat",
+  "competences": [
+   "SQL",
+   "React",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "Azure",
+   "C#",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "C#",
+   "Power BI",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Full stack developer",
+  "ville": "Casablanca",
+  "competences": [
+   "Docker",
+   "Spark",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Spark",
+   "Python",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "Spark",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "Docker",
+   "C#",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Full stack developer",
+  "ville": "Rabat",
+  "competences": [
+   "SQL",
+   "Python",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Dev React",
+  "ville": "Rabat",
+  "competences": [
+   "Spark",
+   "Power BI",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "React",
+   "Angular",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Full-Stack",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Power BI",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "Azure",
+   "Node.js",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Full stack developer",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Power BI",
+   "React"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "C#",
+   "Power BI",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Data Analyst",
+  "ville": "Rabat",
+  "competences": [
+   "Azure",
+   "Kubernetes",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "SQL",
+   "Java",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "React",
+   "Azure",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur .NET",
+  "ville": "Paris",
+  "competences": [
+   "Azure",
+   "Python",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "C#",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "C#",
+   "Spark",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Développeur .NET",
+  "ville": "Rabat",
+  "competences": [
+   "Angular",
+   "Node.js",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Kubernetes",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Node.js",
+   "Azure",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "C#",
+   "Spark",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Python",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Full stack developer",
+  "ville": "Casablanca",
+  "competences": [
+   "Node.js",
+   "Angular",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Java",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Docker",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "Power BI",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "SQL",
+   "Angular",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Java",
+   "Python",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Docker",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Rabat",
+  "competences": [
+   "Angular",
+   "Azure",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Kubernetes",
+   "SQL",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Ingénieur DevOps",
+  "ville": "Paris",
+  "competences": [
+   "Angular",
+   "C#",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur .NET",
+  "ville": "Montréal",
+  "competences": [
+   "Docker",
+   "React",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Full stack developer",
+  "ville": "Rabat",
+  "competences": [
+   "Docker",
+   "Kubernetes",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Full-Stack",
+  "ville": "Montréal",
+  "competences": [
+   "Angular",
+   "Kubernetes",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Full stack developer",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Spark",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "Kubernetes",
+   "Angular",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Angular",
+   "C#",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Full-Stack",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "Java",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Dev React",
+  "ville": "Casablanca",
+  "competences": [
+   "Azure",
+   "Angular",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "C#",
+   "Node.js",
+   "React"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Full-Stack",
+  "ville": "Montréal",
+  "competences": [
+   "SQL",
+   "C#",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Analyst",
+  "ville": "Rabat",
+  "competences": [
+   "SQL",
+   "Java",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur .NET",
+  "ville": "Rabat",
+  "competences": [
+   "Kubernetes",
+   "Docker",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "Python",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "Java",
+   "Node.js",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "Kubernetes",
+   "Angular",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Data Scientist",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "Spark",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Node.js",
+   "Azure",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Python",
+   "Kubernetes",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur BI",
+  "ville": "Casablanca",
+  "competences": [
+   "Azure",
+   "Power BI",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Dev React",
+  "ville": "Paris",
+  "competences": [
+   "Docker",
+   "Azure",
+   "React"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "Angular",
+   "C#",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "C#",
+   "Python",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Java",
+   "Azure",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur BI",
+  "ville": "Montréal",
+  "competences": [
+   "Java",
+   "Docker",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Kubernetes",
+   "React",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Spark",
+   "Angular",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "C#",
+   "Azure",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Full-Stack",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "SQL",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Angular",
+   "Docker",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur BI",
+  "ville": "Casablanca",
+  "competences": [
+   "SQL",
+   "Node.js",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Dev React",
+  "ville": "Rabat",
+  "competences": [
+   "Angular",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Azure",
+   "Java",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Rabat",
+  "competences": [
+   "Node.js",
+   "Python",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Angular",
+   "Azure",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "Node.js",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Paris",
+  "competences": [
+   "React",
+   "Spark",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Full-Stack",
+  "ville": "Rabat",
+  "competences": [
+   "Angular",
+   "Kubernetes",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "React",
+   "Power BI",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Spark",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "C#",
+   "Python",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Full-Stack",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Azure",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Data Analyst",
+  "ville": "Rabat",
+  "competences": [
+   "C#",
+   "Node.js",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "Python",
+   "SQL",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Dev React",
+  "ville": "Fès",
+  "competences": [
+   "Python",
+   "Docker",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Dev React",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "React",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Azure",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "React",
+   "Angular",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Angular",
+   "Power BI",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur Full-Stack",
+  "ville": "Paris",
+  "competences": [
+   "Kubernetes",
+   "React",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur .NET",
+  "ville": "Rabat",
+  "competences": [
+   "Python",
+   "Kubernetes",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur BI",
+  "ville": "Fès",
+  "competences": [
+   "C#",
+   "Kubernetes",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Azure",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "C#",
+   "React",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur BI",
+  "ville": "Casablanca",
+  "competences": [
+   "React",
+   "SQL",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Java",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "Docker",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Docker",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur Java",
+  "ville": "Montréal",
+  "competences": [
+   "Spark",
+   "Python",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "Power BI",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Angular",
+   "Azure",
+   "React"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "Python",
+   "Angular",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur Full-Stack",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "Python",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur Java",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "React",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Développeur Java",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "React",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur .NET",
+  "ville": "Paris",
+  "competences": [
+   "Azure",
+   "SQL",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "SQL",
+   "Docker",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur .NET",
+  "ville": "Paris",
+  "competences": [
+   "Spark",
+   "Docker",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "Angular",
+   "SQL",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Power BI",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Full stack developer",
+  "ville": "Paris",
+  "competences": [
+   "C#",
+   "Power BI",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "C#",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "React",
+   "Java",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Dev React",
+  "ville": "Paris",
+  "competences": [
+   "Power BI",
+   "React",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "Java",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "Docker",
+   "Python",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Full stack developer",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Kubernetes",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur BI",
+  "ville": "Montréal",
+  "competences": [
+   "Node.js",
+   "Spark",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "Node.js",
+   "Python",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "Python",
+   "SQL",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "React",
+   "C#",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Java",
+  "ville": "Montréal",
+  "competences": [
+   "Java",
+   "Angular",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Java",
+   "Kubernetes",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Java",
+  "ville": "Rabat",
+  "competences": [
+   "Azure",
+   "Node.js",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Azure",
+   "Angular",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "Python",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "C#",
+   "Kubernetes",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Node.js",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Angular",
+   "C#",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur .NET",
+  "ville": "Montréal",
+  "competences": [
+   "SQL",
+   "Angular",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "C#",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Python",
+   "Power BI",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "React",
+   "Python",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Node.js",
+   "Azure",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "React",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur Java",
+  "ville": "Fès",
+  "competences": [
+   "Node.js",
+   "Docker",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Full stack developer",
+  "ville": "Montréal",
+  "competences": [
+   "Java",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur DevOps",
+  "ville": "Rabat",
+  "competences": [
+   "Docker",
+   "Java",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Java",
+   "SQL",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Spark",
+   "C#",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "Kubernetes",
+   "Node.js",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "Java",
+   "Power BI",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "Spark",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "Kubernetes",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "SQL",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Dev React",
+  "ville": "Rabat",
+  "competences": [
+   "SQL",
+   "Python",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Full stack developer",
+  "ville": "Casablanca",
+  "competences": [
+   "Spark",
+   "Java",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur Java",
+  "ville": "Casablanca",
+  "competences": [
+   "Java",
+   "Python",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur Java",
+  "ville": "Fès",
+  "competences": [
+   "Angular",
+   "React",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Azure",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Développeur Java",
+  "ville": "Casablanca",
+  "competences": [
+   "Node.js",
+   "Spark",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur Full-Stack",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Azure",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Analyst",
+  "ville": "Paris",
+  "competences": [
+   "Java",
+   "React",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "C#",
+   "Azure",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Kubernetes",
+   "Node.js",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "Azure",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "Docker",
+   "Java",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Spark",
+   "Power BI",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Data Analyst",
+  "ville": "Rabat",
+  "competences": [
+   "Node.js",
+   "Java",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur BI",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "Kubernetes",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Dev React",
+  "ville": "Fès",
+  "competences": [
+   "Azure",
+   "Power BI",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Power BI",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Python",
+   "SQL",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "SQL",
+   "Java",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Node.js",
+   "Java",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Scientist",
+  "ville": "Montréal",
+  "competences": [
+   "Node.js",
+   "Power BI",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "SQL",
+   "Python",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "Spark",
+   "Kubernetes",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "C#",
+   "Azure",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Full stack developer",
+  "ville": "Montréal",
+  "competences": [
+   "Docker",
+   "Azure",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Full-Stack",
+  "ville": "Rabat",
+  "competences": [
+   "Java",
+   "Python",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Power BI",
+   "Docker",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Scientist",
+  "ville": "Rabat",
+  "competences": [
+   "Azure",
+   "Kubernetes",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Full-Stack",
+  "ville": "Paris",
+  "competences": [
+   "Java",
+   "Power BI",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Dev React",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "Angular",
+   "SQL",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Java",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Java",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur Full-Stack",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "Angular",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur BI",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Docker",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Dev React",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "Azure",
+   "React"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur BI",
+  "ville": "Montréal",
+  "competences": [
+   "React",
+   "SQL",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Full-Stack",
+  "ville": "Casablanca",
+  "competences": [
+   "Python",
+   "Node.js",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "SQL",
+   "Kubernetes",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur Java",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Power BI",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Java",
+   "Kubernetes",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "Java",
+   "C#",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Ingénieur BI",
+  "ville": "Rabat",
+  "competences": [
+   "Power BI",
+   "Node.js",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "Node.js",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Java",
+   "SQL",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Scientist",
+  "ville": "Montréal",
+  "competences": [
+   "Java",
+   "Node.js",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Ingénieur BI",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Node.js",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "Spark",
+   "SQL",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Dev React",
+  "ville": "Casablanca",
+  "competences": [
+   "C#",
+   "Azure",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Analyst",
+  "ville": "Montréal",
+  "competences": [
+   "Spark",
+   "Java",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "C#",
+   "Java",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Python",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Full stack developer",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "Node.js",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "Docker",
+   "React",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "Angular",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Docker",
+   "Power BI",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "Python",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Power BI",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Spark",
+   "React"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur BI",
+  "ville": "Montréal",
+  "competences": [
+   "Java",
+   "React",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Ingénieur DevOps",
+  "ville": "Paris",
+  "competences": [
+   "Power BI",
+   "Node.js",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "React",
+   "Node.js",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Full stack developer",
+  "ville": "Rabat",
+  "competences": [
+   "Docker",
+   "Azure",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Développeur Full-Stack",
+  "ville": "Fès",
+  "competences": [
+   "SQL",
+   "React",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Java",
+   "Spark",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Développeur Full-Stack",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "C#",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "Azure",
+   "Power BI",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur Full-Stack",
+  "ville": "Fès",
+  "competences": [
+   "Python",
+   "Spark",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Casablanca",
+  "competences": [
+   "React",
+   "Docker",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Docker",
+   "Azure",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur .NET",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "Azure",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Analyst",
+  "ville": "Fès",
+  "competences": [
+   "SQL",
+   "Angular",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Full stack developer",
+  "ville": "Casablanca",
+  "competences": [
+   "Angular",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Full-Stack",
+  "ville": "Paris",
+  "competences": [
+   "Angular",
+   "Java",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur BI",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Power BI",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Power BI",
+   "C#",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "Python",
+   "Angular",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Ingénieur DevOps",
+  "ville": "Paris",
+  "competences": [
+   "React",
+   "C#",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Engineer",
+  "ville": "Paris",
+  "competences": [
+   "Spark",
+   "Kubernetes",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Full stack developer",
+  "ville": "Paris",
+  "competences": [
+   "C#",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Angular",
+   "C#",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur .NET",
+  "ville": "Montréal",
+  "competences": [
+   "Docker",
+   "Angular",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Engineer",
+  "ville": "Montréal",
+  "competences": [
+   "Node.js",
+   "Power BI",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Docker",
+   "Azure",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Java",
+  "ville": "Fès",
+  "competences": [
+   "Java",
+   "Docker",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur .NET",
+  "ville": "Rabat",
+  "competences": [
+   "React",
+   "Python",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 0,
+  "poste": "Dev React",
+  "ville": "Rabat",
+  "competences": [
+   "C#",
+   "Power BI",
+   "Kubernetes"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 0,
+  "poste": "Développeur .NET",
+  "ville": "Paris",
+  "competences": [
+   "Docker",
+   "Node.js",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Ingénieur DevOps",
+  "ville": "Rabat",
+  "competences": [
+   "Spark",
+   "Angular",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Data Scientist",
+  "ville": "Casablanca",
+  "competences": [
+   "Spark",
+   "Python",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Analyst",
+  "ville": "Paris",
+  "competences": [
+   "Azure",
+   "C#",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": null,
+  "poste": "Data Engineer",
+  "ville": "Fès",
+  "competences": [
+   "Power BI",
+   "Python",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Data Engineer",
+  "ville": "Rabat",
+  "competences": [
+   "Power BI",
+   "Spark",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 9,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "C#",
+   "React",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Développeur Full-Stack",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "Docker",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Développeur Full-Stack",
+  "ville": "Montréal",
+  "competences": [
+   "Python",
+   "React",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Ingénieur DevOps",
+  "ville": "Paris",
+  "competences": [
+   "React",
+   "Azure",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Ingénieur DevOps",
+  "ville": "Montréal",
+  "competences": [
+   "Kubernetes",
+   "Azure",
+   "Spark"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 9,
+  "poste": "Développeur .NET",
+  "ville": "Paris",
+  "competences": [
+   "SQL",
+   "Angular",
+   "Java"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "React",
+   "Angular",
+   "Docker"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 12,
+  "poste": "Développeur Java",
+  "ville": "Fès",
+  "competences": [
+   "Azure",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur BI",
+  "ville": "Paris",
+  "competences": [
+   "Spark",
+   "Power BI",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Développeur .NET",
+  "ville": "Fès",
+  "competences": [
+   "Angular",
+   "Spark",
+   "Power BI"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Ingénieur BI",
+  "ville": "Montréal",
+  "competences": [
+   "Spark",
+   "Docker",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 3,
+  "poste": "Data Scientist",
+  "ville": "Paris",
+  "competences": [
+   "Kubernetes",
+   "React",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Ingénieur DevOps",
+  "ville": "Casablanca",
+  "competences": [
+   "C#",
+   "React",
+   "SQL"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Dev React",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "Azure",
+   "Angular"
+  ]
+ },
+ {
+  "promo": 2022,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 6,
+  "poste": "Data Engineer",
+  "ville": "Casablanca",
+  "competences": [
+   "Power BI",
+   "SQL",
+   "Azure"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 1,
+  "poste": "Full stack developer",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "Azure",
+   "C#"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 1,
+  "poste": "Dev React",
+  "ville": "Montréal",
+  "competences": [
+   "Azure",
+   "React",
+   "Python"
+  ]
+ },
+ {
+  "promo": 2025,
+  "filiere": "Big Data",
+  "premier_emploi_mois": 2,
+  "poste": "Développeur Java",
+  "ville": "Paris",
+  "competences": [
+   "Angular",
+   "SQL",
+   "Node.js"
+  ]
+ },
+ {
+  "promo": 2023,
+  "filiere": "Big Data",
+  "premier_emploi_mois": null,
+  "poste": "Dev React",
+  "ville": "Paris",
+  "competences": [
+   "Power BI",
+   "Docker",
+   "React"
+  ]
+ },
+ {
+  "promo": 2024,
+  "filiere": "Full-Stack",
+  "premier_emploi_mois": 6,
+  "poste": "Data Scientist",
+  "ville": "Fès",
+  "competences": [
+   "Kubernetes",
+   "React",
+   "Node.js"
+  ]
+ }
+]
